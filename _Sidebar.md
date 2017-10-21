@@ -12,7 +12,7 @@
       * Características del usuario
       * Restricciones
       * Atención y dependencias
-   * Los requisitos específicos
+   * [Los requisitos específicos](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos)
       * [Especificación de estándar](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos)
       * [Requerimientos Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-Funcionales)
       * [Requerimientos no Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-No-Funcionales)
