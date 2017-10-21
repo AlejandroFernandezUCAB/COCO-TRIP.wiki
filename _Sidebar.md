@@ -1,6 +1,6 @@
 # Documento ERS
 -------------------
-   * Introducción[g](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+   * [Introducción](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
       * [Propósito](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
       * [Alcance](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
       * [Definiciones, siglas y abreviaciones](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
