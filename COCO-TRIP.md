@@ -1,3 +1,4 @@
+# Introducción
 ### Propósito
 
 
@@ -16,3 +17,23 @@ COCO-TRIP posee un modulo para la gestión de amigos y grupos, que tiene como ve
 * ### Módulo para la gestión de lugares turísticos y actividades en lugares turísticos
 * ### Módulo para la gestión de eventos y localidades de eventos
 * ### Módulo para la gestión de categorías
+
+## Definiciones, siglas y abreviaciones
+| Concepto | Descripción |
+| --- | --- |
+| Requerimiento Funcional | Exponen la interacción entre el sistema y el entorno donde se desenvuelve independientemente de su implementación. |
+| Requerimiento No funcional | Exponen características del sistema que son apreciables por el usuario, que no incluyen una relación directa con el comportamiento funcional del sistema. Los requerimientos no funcionales abarcan restricciones como el desempeño, la precisión, recursos consumidos, seguridad, etc. | 
+| Caso de Uso | Representa una funcionalidad que puede ejecutar un actor en el sistema. Es una descripción funcional del sistema. | 
+| Gestión | En este sistema específico se refiere a las operaciones de Agregar, Consultar, Modificar, Eliminar y, dependiendo del caso, Activar e Desactivar. |
+
+## Referencias
+
+* IEEE std. 8-30. IEEE “Recomended practice for software requirements specifications”, IEEE, 2011.
+
+## Apreciación Global
+
+El documento se encuentra estructurado en áreas que abarcan información relevante acerca de las diferentes funcionalidades que presentara el sistema a desarrollar, así como las diferentes condiciones que implican en cada una de ellas.
+
+Además, se presentan los diseños basados en el modelo UML de los diferentes procesos que llevara a cabo el sistema durante su funcionamiento. Estos se presentarán en forma de diagrama y cubrirán aspectos relevantes del mismo.
+
+El documento presenta 4 áreas: para la descripción general del proyecto, descripción de requisitos específicos, requerimientos funcionales y no funcionales y diagramas.
