@@ -1,6 +1,7 @@
-Welcome to the COCO-TRIP wiki!
+#COCO-TRIP
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Módulo | Descripción | Integrante | Grupo |
+| --- | --- | --- | --- |
+| 1 | Módulo de ingreso y gestión de registro de usuario y página inicial | Carlos Valero | 1 |
+| 1 | Módulo de ingreso y gestión de registro de usuario y página inicial | Pedro García | 1 |
+| 1 | Módulo de ingreso y gestión de registro de usuario y página inicial | Homero Manrique | 1 |
