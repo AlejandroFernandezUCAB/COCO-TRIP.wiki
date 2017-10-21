@@ -1,0 +1,44 @@
+
+
+{| 
+!Caso de Uso
+|CU_02_02: Modificar preferencias
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario.
+# Estar en el perfil del usuario y seleccionar la opción Editar Preferencias
+|-
+!Condición Final del Éxito
+|Se agrega correctamente la preferencia
+|-
+!Condición Final de Fallo
+|El usuario no logró agregar correctamente la preferencia.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona la categoría que quiere agregar como preferencias.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario modifica sus preferencias.
+#El sistema indica que la acción se realizó exitosamente.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1.1 El usuario presiona la categoría a agregar y aparecerá en su lista de preferencias.
+<br>
+1.2 EL usuario presiona la categoría a eliminar en su lista de preferencias.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
