@@ -11,7 +11,7 @@
       * [Funciones del producto](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
       * [Características del usuario](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
       * [Restricciones](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
-      * Atención y dependencias](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+      * [Atención y dependencias](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
    * [Los requisitos específicos](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requisitos-Espec%C3%ADficos)
       * [Especificación de estándar](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos)
       * [Requerimientos Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-Funcionales)
