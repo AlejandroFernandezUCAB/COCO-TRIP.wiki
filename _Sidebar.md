@@ -13,7 +13,7 @@
       * Atención y dependencias
    * Los requisitos específicos
       * Especificación de estándar 
-      * Requerimientos funcionales
-      * Requerimientos no funcionales
+      * [Requerimientos Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-Funcionales)
+      * [Requerimientos no Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-No-Funcionales)
    * Casos de uso
    * Diagrama de casos de uso
