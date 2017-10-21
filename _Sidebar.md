@@ -11,4 +11,9 @@
       * Características del usuario
       * Restricciones
       * Atención y dependencias
-   * Los requisitos especificos
+   * Los requisitos específicos
+      * Especificación de estándar 
+      * Requerimientos funcionales
+      * Requerimientos no funcionales
+   * Casos de uso
+   * Diagrama de casos de uso
