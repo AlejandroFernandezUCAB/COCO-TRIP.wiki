@@ -1,8 +1,91 @@
-Casos de Uso - Módulo 3
-Módulo para la gestión de amistades y grupos
-#CU_03_01
-#CU_03_02
-#CU_03_03
+== Casos de Uso - Módulo 3 ==
+== Módulo para la gestión de amistades y grupos ==
+=== CU_03_01 ===
+
+{| 
+!Caso de Uso
+|CU_03_01: Agregar amigo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+# Haber buscado y seleccionado a la persona que se desea agregar.
+|-
+!Condición Final del Éxito
+|Se agrega correctamente el amigo
+|-
+!Condición Final de Fallo
+|El usuario no logra agregar al amigo
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón de Agregar a mis Amigos.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona el botón “Agregar amigo”.
+#El sistema indica que la acción se realizó exitosamente.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El sistema indica que no se pudo realizar la acción.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_02 ===
+
+{| 
+!Caso de Uso
+|CU_03_02: Buscar Amigos
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|El usuario logra buscar al amigo.
+|-
+!Condición Final de Fallo
+|El usuario no encuentra al amigo.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Se selecciona la opción de Amigos y buscar amigos.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Encontrar Amigo”, lo cual despliega un espacio donde podrá buscarlo por su nombre o nombre de usuario.
+#El sistema devuelve la lista de coincidencias.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario no puede encontrar al amigo puesto que no existe en el sistema.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_03 ===
 
 {| 
 !Caso de Uso
@@ -11,7 +94,6 @@ Módulo para la gestión de amistades y grupos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Instalar la aplicación.
 # Haber iniciado sesión en la cuenta del usuario
 |-
 !Condición Final del Éxito
@@ -46,7 +128,7 @@ Módulo para la gestión de amistades y grupos
 #Fecha: 
 |}
 
-#CU_03_04
+=== CU_03_04 ===
 
 {| 
 !Caso de Uso
@@ -55,7 +137,6 @@ Módulo para la gestión de amistades y grupos
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Instalar la aplicación.
 # Haber iniciado sesión en la cuenta del usuario
 # Visualizar la lista de amigos
 |-
@@ -92,22 +173,276 @@ Módulo para la gestión de amistades y grupos
 |}
 
 
-#CU_03_05
-#CU_03_06
-#CU_03_07
-#CU_03_08
-#CU_03_09
-#CU_03_10
-#CU_03_11
+=== CU_03_05 ===
 
 {| 
 !Caso de Uso
-|CU_03_04: Eliminar grupo
+|CU_03_05: Visualizar Perfil de Amigo
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Instalar la aplicación.
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|Se visualiza correctamente el perfil del amigo
+|-
+!Condición Final de Fallo
+|No se visualiza correctamente el perfil del amigo
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el nombre del amigo en la búsqueda
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona un nombre en la búsqueda de amigos.
+#El sistema despliega el perfil de la persona.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_06 ===
+
+{| 
+!Caso de Uso
+|CU_03_06: Recomendar Aplicación
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+# Haber buscado mediante facebook y seleccionado a la persona que se desea recomendar la aplicación.
+|-
+!Condición Final del Éxito
+|Se envía correctamente un correo con información y link de la aplicación.
+|-
+!Condición Final de Fallo
+|No se envía correctamente el correo.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón “Recomendar aplicación”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Recomendar aplicación”.
+#El sistema despliega una ventana flotante en la cual el usuario debe confirmar la acción.
+#El usuario selecciona “aceptar” para confirmar la acción y enviar el correo.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+
+=== CU_03_07 ===
+
+{| 
+!Caso de Uso
+|CU_03_07: Recibir Notificaciones
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|Se visualiza correctamente la lista de notificaciones
+|-
+!Condición Final de Fallo
+|El usuario no logra visualizar la lista de notificaciones
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón “Notificaciones”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Notificaciones”.
+#El sistema despliega el menú de notificaciones.
+#El usuario se desliza por medio del panel deslizante, y visualiza las solicitudes.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario no puede visualizar la lista de notificaciones ya que no tiene ninguna solicitud.
+#El usuario acepta o declina las solicitudes
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_08 ===
+
+{| 
+!Caso de Uso
+|CU_03_08: Crear Grupo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|Se crea el grupo
+|-
+!Condición Final de Fallo
+|El usuario no logra crear el grupo
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Se selecciona el botón "Agregar Grupo".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción agregar grupo.
+#El sistema despliega la información necesaria para crear el grupo.
+#El usuario completa los campos y selecciona “Crear”.
+#El sistema confirma la acción
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_09 ===
+
+{| 
+!Caso de Uso
+|CU_03_09: Visualizar Grupo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|Se visualizan los grupos del usuario.
+|-
+!Condición Final de Fallo
+|El usuario no logra agregar el grupo.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Se selecciona el botón "Grupos".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selección el botón de grupos.
+#El sistema despliega una lista de los grupos que tiene el usuario.
+#El usuario se mueve por medio del panel deslizante al grupo que desea visualizar. 
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario no puede visualizar los grupos puesto no tiene ninguno creado o no pertenece a ninguno.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_10 ===
+
+{| 
+!Caso de Uso
+|CU_03_10: Ver Detalle de Grupo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+#Tener un grupo agregado o pertenecer a uno.
+|-
+!Condición Final del Éxito
+|Se visualiza el detalle del grupo.
+|-
+!Condición Final de Fallo
+|El usuario no logra visualizar el detalle del grupo..
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Se selecciona el botón "Ver detalle".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selección el botón de "Ver detalle".
+#El sistema despliega la información del grupo.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario no puede visualizar la información del grupo puesto no tiene ninguno creado o no pertenece a ninguno.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+=== CU_03_11 ===
+
+{| 
+!Caso de Uso
+|CU_03_11: Eliminar grupo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
 # Haber iniciado sesión en la cuenta del usuario
 |-
 !Condición Final del Éxito
@@ -142,16 +477,15 @@ Módulo para la gestión de amistades y grupos
 #Fecha: 
 |}
 
-#CU_03_12
+=== CU_03_12 ===
 
 {| 
 !Caso de Uso
-|CU_03_04: Modificar grupo
+|CU_03_12: Modificar grupo
 |-
 !colspan="2"|Precondiciones
 |-
 |colspan="2"|
-# Instalar la aplicación.
 # Haber iniciado sesión en la cuenta del usuario
 # El grupo debe estar previamente creado
 |-
@@ -188,4 +522,48 @@ Módulo para la gestión de amistades y grupos
 #Fecha: 
 |}
 
-#CU_03_13
+=== CU_03_13 ===
+
+{| 
+!Caso de Uso
+|CU_03_13: Salir grupo de amigos
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Haber iniciado sesión en la cuenta del usuario
+# Pertenecer a un grupo de amigos.
+# No ser el creador del grupo.
+|-
+!Condición Final del Éxito
+|El usuario sale correctamente del grupo.
+|-
+!Condición Final de Fallo
+|No se sale correctamente del grupo.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón “Salir del Grupo”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Salir del grupo”.
+#El sistema despliega una ventana flotante en la cual el usuario debe confirmar la acción.
+#El usuario selecciona “aceptar” para confirmar la acción y salir del grupo.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
