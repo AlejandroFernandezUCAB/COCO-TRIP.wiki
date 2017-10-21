@@ -15,5 +15,5 @@
       * Especificación de estándar 
       * [Requerimientos Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-Funcionales)
       * [Requerimientos no Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-No-Funcionales)
-   * Casos de uso
+   * [Casos de uso](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Casos-de-Uso)
    * Diagrama de casos de uso
