@@ -1,0 +1,191 @@
+Casos de Uso - Módulo 3
+Módulo para la gestión de amistades y grupos
+#CU_03_01
+#CU_03_02
+#CU_03_03
+
+{| 
+!Caso de Uso
+|CU_03_03: Visualizar Lista de Amigos
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Instalar la aplicación.
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|Se visualiza correctamente la lista de amigos
+|-
+!Condición Final de Fallo
+|El usuario no logra visualizar la lista de amigos
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón Amistades y Grupos.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción "Amistades y Grupos".
+#El sistema despliega el menú de amigos.
+#El usuario se se desliza por medio del panel deslizante al amigo que desea visualizar.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario no puede visualizar la lista de amigos ya que no tiene ningún amigo agregado.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+#CU_03_04
+
+{| 
+!Caso de Uso
+|CU_03_04: Eliminar Amigos
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Instalar la aplicación.
+# Haber iniciado sesión en la cuenta del usuario
+# Visualizar la lista de amigos
+|-
+!Condición Final del Éxito
+|Se elimina correctamente el amigo
+|-
+!Condición Final de Fallo
+|El usuario no logra eliminar al amigo
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón “Eliminar de mis Amigos”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Eliminar de mis Amigos”.
+#El sistema despliega una ventana flotante en la cual el usuario debe confirmar la acción.
+#El usuario selecciona “aceptar” para confirmar la acción y eliminar al amigo.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+
+#CU_03_05
+#CU_03_06
+#CU_03_07
+#CU_03_08
+#CU_03_09
+#CU_03_10
+#CU_03_11
+
+{| 
+!Caso de Uso
+|CU_03_04: Eliminar grupo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Instalar la aplicación.
+# Haber iniciado sesión en la cuenta del usuario
+|-
+!Condición Final del Éxito
+|Se elimina correctamente el grupo
+|-
+!Condición Final de Fallo
+|El usuario no logra eliminar el grupo
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón “Eliminar Grupo”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Eliminar Grupo”.
+#El sistema despliega una ventana flotante en la cual el usuario debe confirmar la acción.
+#El usuario selecciona “aceptar” para confirmar la acción y eliminar el grupo.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+#CU_03_12
+
+{| 
+!Caso de Uso
+|CU_03_04: Modificar grupo
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Instalar la aplicación.
+# Haber iniciado sesión en la cuenta del usuario
+# El grupo debe estar previamente creado
+|-
+!Condición Final del Éxito
+|Se modifica correctamente el grupo
+|-
+!Condición Final de Fallo
+|El usuario no logra modificar el grupo
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona el botón “Modificar Grupo”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+#El usuario selecciona la opción “Modificar Grupo”.
+#El sistema despliega una seria de opciones disponibles para realizar con dicho grupo.
+#El usuario ingresa los datos que desea modificar del grupo.
+#El usuario selecciona “aceptar” para confirmar la acción y modificar el presupuesto.
+#El CU termina.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario selecciona cancelar.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+#CU_03_13
