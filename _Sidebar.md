@@ -1,6 +1,7 @@
 # Documento ERS
 -------------------
    * Introducción
+      * Propósito 
       * Alcance
       * Definiciones, siglas y abreviaciones
       * Referencias
