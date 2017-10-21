@@ -1,18 +1,18 @@
 # Documento ERS
 -------------------
-   * Introducción
-      * Propósito 
-      * Alcance
-      * Definiciones, siglas y abreviaciones
-      * Referencias
-      * Apreciación global
-   * Descripción global
-      * Perspectiva del producto
-      * Funciones del producto
-      * Características del usuario
-      * Restricciones
-      * Atención y dependencias
-   * [Los requisitos específicos](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos)
+   * Introducción[g](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+      * [Propósito](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+      * [Alcance](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+      * [Definiciones, siglas y abreviaciones](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+      * [Referencias](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+      * [Apreciación global](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/COCO-TRIP)
+   * [Descripción global](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+      * [Perspectiva del producto](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+      * [Funciones del producto](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+      * [Características del usuario](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+      * [Restricciones](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+      * Atención y dependencias](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Descripci%C3%B3n-Global)
+   * [Los requisitos específicos](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requisitos-Espec%C3%ADficos)
       * [Especificación de estándar](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos)
       * [Requerimientos Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-Funcionales)
       * [Requerimientos no Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-No-Funcionales)
