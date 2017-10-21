@@ -1,0 +1,1 @@
+A continuación se describen los Requerimientos No Funcionales:
