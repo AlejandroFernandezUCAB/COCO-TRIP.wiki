@@ -1,4 +1,4 @@
-* 1. 1. * # # #COCO-TRIP
+# COCO-TRIP
 
 | Módulo | Descripción | Integrante | Grupo |
 | - | --- | --- | - |
