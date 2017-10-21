@@ -13,7 +13,7 @@
       * Restricciones
       * Atención y dependencias
    * Los requisitos específicos
-      * Especificación de estándar 
+      * [Especificación de estándar](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos)
       * [Requerimientos Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-Funcionales)
       * [Requerimientos no Funcionales](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Requerimientos-No-Funcionales)
    * [Casos de uso](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Casos-de-Uso)
