@@ -13,6 +13,13 @@ COCO-TRIP tiene un módulo para la gestión del perfil del usuario y sus prefere
 COCO-TRIP posee un modulo para la gestión de amigos y grupos, que tiene como ventajas impulsar el desarrollo de amistades y comunicación entre usuarios de la aplicación. Entre las funcionalidades se encuentran las posibilidades de agregar un amigo, buscar usuarios para agregar como amigos, ver el perfil del usuario que se quiere agregar, visualizar la lista de amigos actuales, eliminar un amigo, recibir notificaciones para solicitudes de amistad y recomendar la aplicación a personas que no se encuentran en el sistema. Además cuenta con la posibilidad de crear grupos de amigos, visualizar el detalle de los mismos, visualizar la lista de grupos actuales, modificar las características del grupo, salir del grupo (Si no es el creador) y eliminar un grupo (Si es el creador).
 
 * ### Módulo para la gestión de eventos y actividades
+COCO-TRIP posee un módulo para la gestión de eventos y actividades que busca facilitar la interacción del cliente con el aplicativo, el alcance del módulo es el siguiente:
+
+•	 Incrementar la satisfacción del cliente/usuario final con el aplicativo.
+•	 Facilitar la búsqueda de eventos y lugares turísticos de preferencia del cliente.
+•	 Facilitar la creación de eventos públicos o privados.
+•	 Disminuir los tiempos de búsqueda de eventos y sitios turísticos cercanos.
+
 * ### Módulo para la gestión de del itinerario
 * ### Módulo de chat entre amistades y grupos
 * ### Módulo para la gestión de lugares turísticos y actividades en lugares turísticos
