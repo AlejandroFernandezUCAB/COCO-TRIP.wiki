@@ -13,7 +13,6 @@ El formato para identificar los requerimientos funcionales es el siguiente: CT_R
 El formato para identificar los requerimientos NO funcionales es el siguiente: CT_RNF_NM_NR
 * CT: Identificación del Proyecto (COCO-TRIP)
 * RNF: Requerimiento No Funcional
-* NM: Número de Modulo
 * NR: Número de Requerimiento
 
 ## Casos de Uso:
