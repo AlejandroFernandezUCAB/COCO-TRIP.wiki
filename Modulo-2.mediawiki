@@ -136,3 +136,94 @@
 #Prioridad: Media
 #Fecha: 
 |}
+
+
+{| 
+!Caso de Uso
+|CU_02_01 Configurar el Sistema
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Haber iniciado sesión en la cuenta del usuario.
+#Estar en el perfil del usuario y seleccionar la opción Configuración del Sistema.
+|-
+!Condición Final del Éxito
+|Se actualizó una configuración del sistema para el usuario.
+|-
+!Condición Final de Fallo
+|El usuario no logró modificar correctamente una configuración.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona un elemento de la configuración que desea modificar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario modifica una configuración.
+# El sistema actualiza el estado de la configuración modificada en la interfaz.
+# El CU termina.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario cambia la configuración de las notificaciones del sistema.
+# El usuario cambia la configuración de las notificaciones de los Eventos.
+# El usuario cambia la configuración de la cuenta de Facebook.
+# El usuario cambia la configuración de la cuenta de Google.
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+
+
+
+
+
+
+{| 
+!Caso de Uso
+|CU_02_05 Visualizar Datos Personales
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Haber iniciado sesión en la cuenta del usuario.
+#Estar en el menú de navegación.
+
+|-
+!Condición Final del Éxito
+|El sistema muestra los datos del usuario en pantalla.
+|-
+!Condición Final de Fallo
+|El sistema no pudo mostrar los datos del usuario en pantalla.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Presiona la opción Perfil en el menú de navegación.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona la opción Perfil en el menú de navegación.
+# El sistema muestra los datos del usuario en el siguiente orden: imagen de perfil, nombre completo, correo electrónico y ubicación.
+# El CU termina.
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
