@@ -21,6 +21,12 @@ A continuación se presentan los requerimientos funcionales dividos por módulos
 ## Módulo 6
 
 ## Módulo 7
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CT_RF_07_01 | El sistema permitirá el registro de lugares turísticos y actividades del lugar turístico. | Alta |
+| CT_RF_07_02 | El sistema permitirá modificar los lugares turísticos, incluyendo la gestión de actividades asociadas al lugar turístico y sus datos correspondientes. | Alta |
+| CT_RF_07_03 | El sistema permitirá habilitar o deshabilitar los lugares turísticos. | Alta |
+| CT_RF_07_04 | El sistema permitirá consultar la lista de lugares turísticos registrados, así como la información detallada de cada uno, incluyendo cada actividad asociada al mismo. | Alta |
 
 ## Módulo 8
 
