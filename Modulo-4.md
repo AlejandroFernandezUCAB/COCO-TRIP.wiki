@@ -22,7 +22,7 @@ El usuario visualiza eventos de su interés cercanos a su ubicación.
 ______________________________________________________________________________________________________
 **Extensiones**
 ______________________________________________________________________________________________________
-1.	El usuario no activó el GPS y se produce un mensaje solicitando lo active.
+El usuario no activó el GPS y se produce un mensaje solicitando lo active.
 ______________________________________________________________________________________________________
 
 
@@ -53,7 +53,7 @@ El usuario visualiza sitios turísticos de su interés cercanos a su ubicación.
 ______________________________________________________________________________________________________
 **Extensiones**
 ______________________________________________________________________________________________________
-1.	El usuario no activó el GPS y se produce un mensaje solicitando lo active.
+El usuario no activó el GPS y se produce un mensaje solicitando lo active.
 ______________________________________________________________________________________________________
 
 
@@ -118,5 +118,5 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________
 **Extensiones**
 ______________________________________________________________________________________________________
-1.	El usuario no seleccionó el evento que desea cancelar.
+El usuario no seleccionó el evento que desea cancelar.
 ______________________________________________________________________________________________________
