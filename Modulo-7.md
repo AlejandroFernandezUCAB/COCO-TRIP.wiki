@@ -26,6 +26,7 @@
 # Se despliega una pantalla con la lista de lugares turísticos registrados y, por cada lugar turístico, se muestra el nombre, una galería de fotos asociadas al lugar turístico, el horario de apertura, el horario de cierre, el precio de entrada (ya sea gratuito o no) y su descripción. Adicionalmente por cada lugar turístico se muestran los botones: ver el detalle, modificar y activar/desactivar lugar turístico. En la parte superior de la pantalla debe estar disponible un botón para agregar un nuevo lugar turístico. En caso de que la lista de lugares turísticos supere las dimensiones de la interfaz se debe incluir paginación en la parte inferior de la interfaz para que el usuario pueda recorrer toda la lista.
 # El usuario selecciona el botón de ver el detalle de un lugar turístico presente en la lista desplegada.
 # Se despliega una pantalla con la información detallada del lugar turístico compuesta por: nombre del lugar turístico, las fotos del lugar turístico, categorías, sub-categorías, la lista de actividades del lugar turístico si aplica, el horario de apertura y cierre del lugar turístico, el costo, la descripción, la dirección, el número de teléfono, el correo electrónico asociado al lugar turístico y su ubicación en un mapa.
+
 |-
 !colspan="2"|Extensiones
 |-
