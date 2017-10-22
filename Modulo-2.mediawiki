@@ -27,7 +27,7 @@
 # El usuario ingresa a la página de inicio de la aplicación luego de conectarse.
 # El usuario despliega el menú lateral e ingresa al módulo “Perfil”.
 # El usuario podrá visualizar datos como su nickname, correo electrónico y su localización. También podrá ver distintas opciones, entre ellas “Modificar Datos Personales”.
-# El usuario podrá modificar datos personales como: Nombre, Apellido, Fecha de Nacimiento, Número Telefónico, Genero y Cambiar Contraseña.
+# El usuario podrá modificar datos personales como: Nombre, Apellido, Fecha de Nacimiento, Género y Cambiar Contraseña. El usuario cuando vaya a cambiar la contraseña, a este se le solicitará confirmarla. Después de confirma dicha información se le pedirá la nueva contraseña.
 # El usuario guarda los cambios realizados.
 # Fin del caso de uso
 
