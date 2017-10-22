@@ -37,19 +37,15 @@
 |colspan="2"|
 1. El usuario selecciona la opción regresar y regresa a la página de inicio.
 <br>
-1.2 EL usuario presiona la categoría a eliminar en su lista de preferencias.
-<br>
 4.1. El usuario podrá editar su nombre
 <br>
 4.2. El usuario podrá editar su apellido
 <br>
 4.3. El usuario podrá editar su fecha de nacimiento
 <br>
-4.4. El usuario podrá editar su número telefónico
+4.4. El usuario podrá editar su género.
 <br>
-4.5. El usuario podrá editar su género.
-<br>
-4.6. El usuario podrá cambiar su contraseña.
+4.5. El usuario podrá cambiar su contraseña.
 |-
 !colspan="2"|Planificación
 |-
