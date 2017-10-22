@@ -6,6 +6,7 @@
 El sistema presentará un conjunto de funcionalidades que permitirán a los usuarios de una manera eficiente e intuitiva manejar el desarrollo turístico y la información de eventos. Este se encontrará dividido en varios módulos los cuales presentarán funciones específicas.
 
 * ### Módulo de ingreso y gestión de registro de usuario y página inicial
+COCO-TRIP tiene un módulo para la gestión del perfil del usuario y sus preferencias. Este módulo tiene como propósito permitir a los usuarios editar sus datos y preferencias en cualquier momento, además de poder borrar su cuenta si este lo desea. Entre las diversas funcionalidades que tiene este módulo, el usuario podrá editar datos sus datos personales como su nombre, apellido, su fecha de nacimiento, su género, su foto y además podrá cambiar su contraseña. A su vez el usuario podrá editar sus preferencias, ya que estas son primordiales a la hora de darle sugerencias de eventos o sitios turísticos.  Otra funcionalidad de este módulo es que el usuario podrá modificar la configuración del sistema, aquí podrá gestionar sus cuentas vinculadas. Este módulo también le permitirá al usuario borrar su cuenta si este lo desea.
 * ### Módulo para la gestión del perfil del usuario y sus preferencias
 * ### Módulo para la gestión de amistades y grupos
 
