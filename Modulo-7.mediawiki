@@ -46,7 +46,8 @@
 #Fecha: 12/11/2017
 |}
 
- </br>
+
+
 
 {| 
 !Caso de Uso
@@ -95,6 +96,69 @@
 6.1. Si el usuario quiere agregar un precio de entrada al lugar turístico: El usuario ingresa el precio de entrada del lugar turístico en el campo “Costo”. Este campo es opcional y, en caso de que se deje vacío, se asumirá que la entrada es gratuita.
 <br>
 6.2. Si el usuario presiona el botón “Agregar actividad”: Se despliegan tres campos nuevos en la pantalla para ingresar los datos necesarios para crear la actividad del lugar turístico, los campos deben contener una descripción breve de la información a ingresar. Los campos son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. Todos los campos son obligatorios. Adicionalmente, el usuario podrá cancelar la creación de la actividad presionando un botón en la pantalla.
+|-
+!colspan="4"|Planificación
+|-
+|colspan="4"|
+#Prioridad: Alta
+#Fecha: 12/11/2017
+|}
+
+
+
+
+{| 
+!Caso de Uso
+|CU_07_03: Modificar lugar turístico
+|-
+!colspan="4"|Precondiciones
+|-
+|colspan="4"|
+# Pantalla que contiene la lista de lugares turísticos registrados.
+|-
+!Condición Final del Éxito
+|Se despliega una pantalla donde se muestra la información detallada del lugar turístico con un mensaje de éxito, confirmando los cambios del lugar turístico.
+|-
+!Condición Final de Fallo
+|El usuario sale de la pantalla de modificación del lugar turístico presionando una opción disponible en el sidebar.
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario presiona el botón modificar lugar turístico en la pantalla que contiene la lista de lugares turísticos registrados.
+|-
+!colspan="4"|Escenario Principal de Éxito
+|-
+|colspan="4"|
+# El usuario presiona el botón de modificar lugar turístico en la pantalla que contiene la lista de lugares turísticos registrados.
+# Se despliega una pantalla que contiene todos los campos del lugar turístico con su data correspondiente, los campos que deben aparecer para modificar son: el nombre del lugar turístico, las fotos del lugar turístico, la lista de categorías, la lista de sub-categorías, la lista de actividades del lugar turístico, el horario de apertura, el horario de cierre, el costo, la descripción, la dirección, el número de teléfono, el correo electrónico y la ubicación del lugar turístico. Adicionalmente, cada actividad registrada del lugar turístico debe contar con los botones “Modificar” y “Eliminar” para gestionar las actividades del lugar turístico, de igual forma es necesario el botón “Agregar” en caso de que el usuario quiera crear una nueva actividad en el lugar turístico. Los campos deben contener una descripción breve de la información a ingresar y, por cada campo, se debe especificar si es opcional u obligatorio.
+# El usuario edita los campos correspondientes.
+# El usuario presiona el botón de aceptar los cambios. No puede quedar ningún campo obligatorio de los lugares turísticos vacío.
+# Se despliega un mensaje de confirmación de los cambios.
+# Se despliega una pantalla donde se muestra la información detallada del lugar turístico con un mensaje de éxito confirmando los cambios del lugar turístico.
+
+|-
+!colspan="4"|Extensiones
+|-
+|colspan="4"|
+3.1. Si el usuario quiere eliminar una o más fotos: el usuario selecciona las fotos que quiere eliminar haciendo clic sobre ellas en el formulario.
+<br>
+3.2. Si el usuario quiere agregar una o más fotos: el usuario presiona el botón ‘’Seleccionar archivo’’ para seleccionar las fotos del lugar turístico que desea subir al sistema.
+<br>
+3.3. Si el usuario quiere editar la ubicación del lugar turístico: El usuario selecciona en el mapa la nueva ubicación del lugar turístico presionando sobre éste.
+<br>
+3.4. Si el usuario quiere editar las categorías: El usuario presiona sobre la lista de categorías disponibles las que desea agregar o remover del lugar turístico.
+<br>
+3.5. Si el usuario quiere editar las sub-categorías: El usuario presiona sobre la lista de sub-categorías disponibles las que desea agregar o remover del lugar turístico.
+<br>
+3.6. Si el usuario quiere editar el nombre, horario de apertura, horario de cierre, descripción,  dirección, número de teléfono o correo electrónico: El usuario presiona sobre el campo que desea editar e introduce los nuevos datos.
+<br>
+3.7 Si el usuario presiona el botón "Modificar” en la lista de actividades: Se despliegan tres campos nuevos en la pantalla que contienen la data de la actividad seleccionada, los campos que deben aparecer son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. El usuario puede modificar todos los campos. Todos los campos son obligatorios.
+<br>
+3.8 Si el usuario presiona el botón “Eliminar” en la lista de actividades: La actividad es seleccionada para ser eliminada en caso de que el usuario confirme los cambios.
+<br>
+3.9 SI el usuario presiona el botón “Agregar” en la lista de actividades: Se despliegan tres campos nuevos en la pantalla para ingresar los datos necesarios para crear la actividad del lugar turístico, los campos deben contener una descripción breve de la información a ingresar. Los campos son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. Todos los campos son obligatorios.
+
 |-
 !colspan="4"|Planificación
 |-
