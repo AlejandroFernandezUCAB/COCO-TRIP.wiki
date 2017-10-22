@@ -153,12 +153,11 @@
 <br>
 3.6. Si el usuario quiere editar el nombre, horario de apertura, horario de cierre, descripción, dirección, número de teléfono o correo electrónico: El usuario presiona sobre el campo que desea editar e introduce los nuevos datos.
 <br>
-3.7. Si el usuario presiona el botón "Modificar” en la lista de actividades: Se despliegan tres campos nuevos en la pantalla que contienen la data de la actividad seleccionada, los campos que deben aparecer son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. El usuario puede modificar todos los campos. Todos los campos son obligatorios.
+3.7. Si el usuario presiona el botón ‘’Modificar’’ en la lista de actividades: Se despliegan tres campos nuevos en la pantalla que contienen la data de la actividad seleccionada, los campos que deben aparecer son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. El usuario puede modificar todos los campos. Todos los campos son obligatorios.
 <br>
-3.8. Si el usuario presiona el botón “Eliminar” en la lista de actividades: La actividad es seleccionada para ser eliminada en caso de que el usuario confirme los cambios.
+3.8. Si el usuario presiona el botón ‘’Eliminar’’ en la lista de actividades: La actividad es seleccionada para ser eliminada en caso de que el usuario confirme los cambios.
 <br>
-3.9. Si el usuario presiona el botón “Agregar” en la lista de actividades: Se despliegan tres campos nuevos en la pantalla para ingresar los datos necesarios para crear la actividad del lugar turístico, los campos deben contener una descripción breve de la información a ingresar. Los campos son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. Todos los campos son obligatorios.
-
+3.9. Si el usuario presiona el botón ‘’Agregar’’ en la lista de actividades: Se despliegan tres campos nuevos en la pantalla para ingresar los datos necesarios para crear la actividad del lugar turístico, los campos deben contener una descripción breve de la información a ingresar. Los campos son: el nombre de la actividad, la foto de la actividad y la descripción de la actividad. Todos los campos son obligatorios.
 |-
 !colspan="2"|Planificación
 |-
@@ -166,3 +165,4 @@
 #Prioridad: Alta
 #Fecha: 12/11/2017
 |}
+
