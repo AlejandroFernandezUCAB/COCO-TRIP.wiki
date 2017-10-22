@@ -47,8 +47,6 @@
 |}
 
 
-
-
 {| 
 !Caso de Uso
 |CU_07_02: Agregar lugar turístico
@@ -103,7 +101,6 @@
 #Prioridad: Alta
 #Fecha: 12/11/2017
 |}
-
 
 
 {| 
@@ -165,4 +162,3 @@
 #Prioridad: Alta
 #Fecha: 12/11/2017
 |}
-
