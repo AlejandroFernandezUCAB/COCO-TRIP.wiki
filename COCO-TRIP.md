@@ -17,6 +17,8 @@ COCO-TRIP posee un modulo para la gestión de amigos y grupos, que tiene como ve
 * ### Módulo de chat entre amistades y grupos
 * ### Módulo para la gestión de lugares turísticos y actividades en lugares turísticos
 * ### Módulo para la gestión de eventos y localidades de eventos
+
+COCO_TRIP ofrece un módulo para la gestión de eventos y localidades de eventos. Este módulo permitirá al administrador de la aplicación agregar localidades por categorías colocando su respectiva información: nombre, ubicación, descripción y señalar la categoría preferida. Una vez creada la localidad, el sistema ofrecerá las opciones de actualizar datos y eliminarla, si así lo desea el usuario. Además de estas funcionalidades, este módulo también permitirá la creación de eventos en alguna de las localidades existentes, actualizar datos y eliminar tambien el evento, la información pertinente de los eventos son: nombre del evento, descripción, precio de entrada.
 * ### Módulo para la gestión de categorías
 
 COCO-TRIP posee un módulo para la gestión de categorías que serán partes del funcionamiento del sistema. Entre las funcionalidades que poseerá dicho modulo, se encuentra la posibilidad de crear dos tipos de categorías, una categoría principal con un nombre para la misma, descripción y una sub-categoría perteneciente a la categoría principal con la modalidad de dos niveles. Modificación de una categoría existente con los datos registrados en su creación. Habilitación o anulación de una categoría existente. Listar las categorías que existen en el sistema.
