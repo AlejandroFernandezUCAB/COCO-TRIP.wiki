@@ -134,13 +134,6 @@
 # Fin del caso de uso.
 
 |-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-1.1 El usuario presiona la categoría a agregar y aparecerá en su lista de preferencias.
-<br>
-1.2 EL usuario presiona la categoría a eliminar en su lista de preferencias.
-|-
 !colspan="2"|Planificación
 |-
 |colspan="2"|
