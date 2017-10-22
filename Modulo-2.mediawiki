@@ -171,10 +171,11 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-# El usuario cambia la configuración de las notificaciones del sistema.
-# El usuario cambia la configuración de las notificaciones de los Eventos.
-# El usuario cambia la configuración de la cuenta de Facebook.
-# El usuario cambia la configuración de la cuenta de Google.
+1.1 El usuario cambia la configuración de las notificaciones del sistema.
+1.2 El usuario cambia la configuración de las notificaciones de los Eventos.
+1.3 El usuario cambia la configuración de la cuenta de Facebook.
+1.4 El usuario cambia la configuración de la cuenta de Google.
+
 
 |-
 !colspan="2"|Planificación
