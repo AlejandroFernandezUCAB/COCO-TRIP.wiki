@@ -1,27 +1,28 @@
-**Caso de Uso	CU_04_01:** Buscar eventos cercanos.
-
+**Caso de Uso	| CU_04_01:** Buscar eventos cercanos.
+______________________________________________________________________________________________________
 **Precondiciones**
+______________________________________________________________________________________________________
 1.	Sesión activa.
 2.	GPS activo.
 3.	Preferencias especificadas por el usuario.
-
-**Condición Final de Éxito**	El usuario logra visualizar los eventos de interés cercanos a su ubicación actual.
-
-**Condición Final de Fallo**	El usuario no visualiza el mapa.
-
-**Actor Primario**             •  Usuario Final.
-
-**Disparador**	                Activar el GPS, ingresar al menú del aplicativo y seleccionar la opción “Eventos”.
-
+______________________________________________________________________________________________________
+**Condición Final de Éxito**	| El usuario logra visualizar los eventos de interés cercanos a su ubicación actual.
+______________________________________________________________________________________________________
+**Condición Final de Fallo**	| El usuario no visualiza el mapa.
+______________________________________________________________________________________________________
+**Actor Primario**              | •  Usuario Final.
+______________________________________________________________________________________________________
+**Disparador**	                | Activar el GPS, ingresar al menú del aplicativo y seleccionar la opción “Eventos”.
+______________________________________________________________________________________________________
 
 **Escenario Principal de Éxito**
-
+______________________________________________________________________________________________________
 El usuario visualiza eventos de su interés cercanos a su ubicación.
-
+______________________________________________________________________________________________________
 **Extensiones**
-
+______________________________________________________________________________________________________
 1.	El usuario no activó el GPS y se produce un mensaje solicitando lo active.
-
+______________________________________________________________________________________________________
 
 
 
