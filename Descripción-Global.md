@@ -13,4 +13,5 @@
 ## Prorratear los Requisitos
 Los siguientes aspectos no están incluidos en esta versión:
 <br>
+<br>
 a) FrontOffice no se comunicará con el BackOffice.
