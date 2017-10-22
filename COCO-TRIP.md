@@ -19,6 +19,8 @@ COCO-TRIP posee un modulo para la gestión de amigos y grupos, que tiene como ve
 * ### Módulo para la gestión de eventos y localidades de eventos
 * ### Módulo para la gestión de categorías
 
+COCO-TRIP posee un módulo para la gestión de categorías que serán partes del funcionamiento del sistema. Entre las funcionalidades que poseerá dicho modulo, se encuentra la posibilidad de crear dos tipos de categorías, una categoría principal con un nombre para la misma, descripción y una sub-categoría perteneciente a la categoría principal con la modalidad de dos niveles. Modificación de una categoría existente con los datos registrados en su creación. Habilitación o anulación de una categoría existente. Listar las categorías que existen en el sistema.
+
 ## Definiciones, siglas y abreviaciones
 | Concepto | Descripción |
 | --- | --- |
