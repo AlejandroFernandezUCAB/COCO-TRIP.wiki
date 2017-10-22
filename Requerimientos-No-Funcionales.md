@@ -1,1 +1,11 @@
-A continuación se describen los Requerimientos No Funcionales:
+# Requerimientos No Funcionales
+
+A continuación se describen los Requerimientos No Funcionales.
+
+|  Identificador    |      Requerimiento      |     Prioridad     |
+|:----------------------:|:-----------------------------------------------------------:|:-----------:|
+| FU_RNF_1 | El sistema COCO TRIP garantizará la confiabilidad y el buen desempeño en el manejo de la concurrencia para todos los usuarios del Sistema. | Alta |
+| FU_RNF_2 | El sistema COCO TRIP FrontOffice requerirá de conexión a internet. | Alta |
+| FU_RNF_3 | El sistema COCO TRIP FrontOffice será ejecutado desde dispositivos Android y iOS. | Alta |
+| FU_RNF_4 | El sistema COCO TRIP BackOffice sólo será ejecutado a través de computadoras| Alta |
+| FU_RNF_5 | El sistema COCO TRIP requerirá ser alojado en un servidor que cumpla con los requerimientos mínimos para su ejecución estable: Memoria RAM 2GB, Memoria Cache 128kb de nivel 1, Procesador Intel Core i3.| Alta |
