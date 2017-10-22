@@ -1,1 +1,1 @@
-Aqui se colocan los diagramas
+![](https://drive.google.com/open?id=0B5P0CDrU8KFsaUxDblF4NWY5ZlU)
