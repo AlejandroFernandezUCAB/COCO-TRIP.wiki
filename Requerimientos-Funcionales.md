@@ -3,7 +3,11 @@ A continuación se presentan los requerimientos funcionales dividos por módulos
 ## Módulo 1
 
 ## Módulo 2
-
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CT_RF_02_01 | El sistema deberá permitir al usuario editar sus datos personales, como su nombre, apellido, localización, cambiar su foto, entre otros. Además de permitirle cambiar su contraseña | Alta |
+| CT_RF_02_02 | El sistema deberá permitir al usuario editar sus preferencias.| Alta |
+| CT_RF_02_03 | El sistema deberá permitir al usuario borrar su cuenta en caso de que lo desee.| Baja |
 ## Módulo 3
 | Identificador | Requerimiento | Prioridad |
 | --- | --- | --- |
