@@ -46,6 +46,7 @@
 #Fecha: 12/11/2017
 |}
 
+
 {| 
 !Caso de Uso
 |CU_07_02: Agregar lugar turístico
