@@ -1,2 +1,3 @@
-## Diagramas de Caso de Uso General del Módulo de Gestión de Lugares Turísticos y Actividades en Lugares Turísticos
-![](https://drive.google.com/open?id=0B1J2P9wEI7s6Z0hzVWlwNzZJTnc)
+## Diagrama de Caso de Uso General del Modulo 7
+
+![](https://lh3.googleusercontent.com/lXoZLkud9JhEcvjuQHAFL_e0IgKm4J6WbplWo76fBl8PidCLuIBsyWcadBs5kYfJ_HwMaW3Th7wE10A=w1600-h794-rw)
