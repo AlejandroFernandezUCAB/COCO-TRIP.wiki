@@ -129,7 +129,7 @@
 # El usuario ingresa a la página de inicio de la aplicación luego de conectarse.
 # El usuario despliega el menú lateral e ingresa al módulo “Perfil”.
 # El usuario podrá visualizar datos como su nickname, correo electrónico y su localización.  También podrá ver distintas opciones, entre ellas “Borrar Cuenta”.
-# El usuario podrá borrar su cuenta.
+# El usuario podrá borrar su cuenta.  El usuario cuando vaya a eliminar o borrar su cuenta, se le pedirá confirmar su contraseña. Una vez hecho esto se procede a borrar la cuenta.
 # El usuario regresa a la pantalla de Log In.
 # Fin del caso de uso.
 
