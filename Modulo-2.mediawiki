@@ -181,7 +181,7 @@
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Prioridad: Media
+#Prioridad: Alta
 #Fecha: 
 |}
 
@@ -225,6 +225,6 @@
 !colspan="2"|Planificación
 |-
 |colspan="2"|
-#Prioridad: Media
+#Prioridad: Alta
 #Fecha: 
 |}
