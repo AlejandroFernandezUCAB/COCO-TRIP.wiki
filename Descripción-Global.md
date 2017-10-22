@@ -5,9 +5,11 @@
 ## Funciones del Producto
 
 ## Características del Usuario
-
+a) Usuarios con telefonos inteligentes y sistema operativo "Android" o "IOS"
+b) Usuarios interesados en "lugares turisticos" a visitar y "Eventos" a disfrutar 
 ## Restricciones
-
+a) Conexión a internet.
+b) Aplicación descargada.
 ## Atención y Dependencias
 
 ## Prorratear los Requisitos
