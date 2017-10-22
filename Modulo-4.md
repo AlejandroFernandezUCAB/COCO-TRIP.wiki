@@ -113,8 +113,8 @@ ________________________________________________________________________________
 ______________________________________________________________________________________________________
 **Escenario Principal de Éxito**
 ______________________________________________________________________________________________________
-El 1. El usuario visualiza la lista de eventos creados. 
-El 2. El usuario selecciona el evento de la lista y presiona el botón “Cancelar Evento”.
+1. El usuario visualiza la lista de eventos creados. 
+2. El usuario selecciona el evento de la lista y presiona el botón “Cancelar Evento”.
 ______________________________________________________________________________________________________
 **Extensiones**
 ______________________________________________________________________________________________________
