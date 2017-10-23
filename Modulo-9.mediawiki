@@ -73,12 +73,9 @@
 |-
 |colspan="2"|
 #Acceder al sitio web del back office.
-#Elegir la opción de Categorías en el menú lateral, el cual despliega varias opciones,
-para elegir la opción “Ver Categorías”.
-#En el listado de todas las categorías, cada una de ellas muestra un listado de opciones, 
-acceder a la opción de “Editar” con el ícono de un lápiz.
-#El administrador podrá editar el nombre de la categoría, su descripción 
-y si desea convertirla en una subcategoría, puede moverla o asignarla a otra categoría.
+#Elegir la opción de Categorías en el menú lateral, el cual despliega varias opciones, <br>para elegir la opción “Ver Categorías”.
+#En el listado de todas las categorías, cada una de ellas muestra un listado de opciones, <br> acceder a la opción de “Editar” con el ícono de un lápiz.
+#El administrador podrá editar el nombre de la categoría, su descripción <br>y si desea convertirla en una subcategoría, puede moverla o asignarla a otra categoría.
 #El administrador guarda los cambios realizados.
 #Fin del caso de uso.
 
@@ -109,7 +106,7 @@ se accede a la opción de “Editar” con el ícono de un lápiz para poder edi
 # Seleccionar “Ver Categorías”.
 |-
 !Condición Final del Éxito
-|El administrador podrá visualizar el listado de las categorías y subcategorías existentes en el sistema.
+|El administrador podrá visualizar el listado de las categorías <br>y subcategorías existentes en el sistema.
 |-
 !Condición Final de Fallo
 |El administrador no podrá visualizar ningún listado correspondiente a las <br>categorías existentes en el sistema.
@@ -131,8 +128,8 @@ se accede a la opción de “Editar” con el ícono de un lápiz para poder edi
 !colspan="2"|Subvariación
 |-
 |colspan="2"|
-3.1.  El administrador selecciona una categoría de la lista y <br> para visualizar las subcategorías presiona la opción de “Listar Subcategorías”,<br> en el ícono de texto. 
-3.2. El administrador podrá visualizar un listado de subcategorías <br> relacionadas a la categoría que previamente seleccionó.
+3.1.  El administrador selecciona una categoría de la lista y <br> para visualizar las subcategorías presiona la opción de “Listar Subcategorías”, en el ícono de texto.<br>
+3.2. El administrador podrá visualizar un listado de subcategorías relacionadas a la categoría que previamente seleccionó.
 
 |-
 !colspan="2"|Planificación
