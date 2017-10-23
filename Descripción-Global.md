@@ -4,6 +4,11 @@
 
 ## Funciones del Producto
 
+El producto tiene la función de facilitarle a un usuario vivir una experiencia turística de alta calidad cuando este realice un viaje.
+Por lo tanto, el producto de software presentara de forma fácil e intuitiva la opción de que el usuario introduzca todas sus preferencias y gustos y en base a esto, reconocer los lugares y eventos a su alrededor que encajen con dichos gustos, para así no perderse ninguno. También le permite generar un itinerario para organizar mejor su tiempo y garantizar el máximo disfrute y provecho de los lugar que visita.
+Por último, también permitirá contactar y buscar amigos dentro del software para así compartir dichas experiencias con ellos. 
+
+
 ## Características del Usuario
 a) Usuarios con telefonos inteligentes y sistema operativo "Android" o "IOS"
 <br>
