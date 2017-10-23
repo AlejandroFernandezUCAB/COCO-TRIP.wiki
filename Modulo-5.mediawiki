@@ -1,0 +1,720 @@
+{| 
+!Caso de Uso
+|CU_05_01: Agregar evento, actividad o lugar al itinerario por fecha y/o prioridad.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario
+|-
+!Condición Final del Éxito
+|Evento, actividad o lugar agregado al itinerario.
+|-
+!Condición Final de Fallo
+|Evento, actividad o lugar no agregado al itinerario.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Agregar Ítem” representado por un símbolo +
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Agregar Ítem” representado por un símbolo +
+# El sistema despliega un buscador para introducir el nombre del evento, actividad o lugar para agregar
+# El usuario selecciona el ítem deseado y confirma la creación.
+# Evento, actividad o lugar agregado al itinerario.	
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-B. El usuario selecciona un evento.
+      2-B1. CU_05_08.
+2-C. El usuario selecciona un lugar.
+      2-C1. CU_05_09
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+<br>
+<br>
+{| 
+!Caso de Uso
+|CU_05_02: Eliminar eventos y/o lugares del itinerario
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario
+# Tener asociados eventos, actividades o lugares turísticos
+|-
+!Condición Final del Éxito
+|Ítem(s) eliminado(s) exitosamente
+|-
+!Condición Final de Fallo
+|Ítem(s) no eliminado(s)
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Eliminar” (representado por ícono de una papelera)
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Eliminar” (representado por ícono de una papelera)
+# El sistema despliega botones de eliminar para cada elemento en el itinerario
+# El usuario presiona “Aceptar” (representado por un checkmark)
+# Ítem(s) eliminado(s) exitosamente
+# El sistema regresa a la página de inicio de la sección “Itinerario”
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario presiona botón para regresar a la vista anterior.
+      2-A1. El sistema regresa a la página de inicio de la sección “Itinerario”
+4-A. Hubo un error y el(los) ítems no fueron eliminado(s).
+      4-A1. El sistema detecta el error.
+      4-A2. El sistema muestra mensaje informando qué error ocurrió
+      4-A3. El sistema regresa a la página de inicio de la sección “Itinerario”.
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+<br> 
+<br>
+
+
+
+{| 
+!Caso de Uso
+|CU_05_03: Agregar itinerario
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario
+|-
+!Condición Final del Éxito
+|Itinerario agregado exitosamente
+|-
+!Condición Final de Fallo
+|Itinerario no agregado
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Agregar” representado por un símbolo +
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Agregar” representado por un símbolo +
+# El sistema despliega los campos de información a llenar por el usuario
+# El usuario llena los campos requeridos para crear el itinerario.
+# El usuario presiona el botón para aceptar, representado por un checkmark.
+# Itinerario agregado exitosamente
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario presiona botón para regresar a la vista anterior.
+      2-A1. El sistema regresa a la página de inicio de la sección “Itinerario”
+4-A. Hubo un error y el itinerario no fue agregado.
+      4-A1. El sistema detecta el error.
+      4-A2. El sistema muestra mensaje informando qué error ocurrió
+      4-A3. El sistema regresa a la página de inicio de la sección “Itinerario”.
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+<br>
+
+
+{| 
+!Caso de Uso
+|CU_05_04: Eliminar itinerario
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario
+|-
+!Condición Final del Éxito
+|Itinerario eliminado exitosamente
+|-
+!Condición Final de Fallo
+|Itinerario no eliminado.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Eliminar” representado por una papelera.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Eliminar” representado por una papelera.
+# El sistema despliega los itinerarios con botón de eliminar
+# El usuario confirma la eliminación del itinerario.
+# El usuario presiona el botón para aceptar, representado por un check.
+# Itinerario(s) eliminado(s) exitosamente
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A. Hubo un error y el itinerario no fue eliminado.
+      4-A1. El sistema detecta el error.
+      4-A2. El sistema muestra mensaje informando qué error ocurrió
+      4-A3. El sistema regresa a la página de inicio de la sección “Itinerario”.
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+<br>
+
+{| 
+!Caso de Uso
+| CU_05_05: Modificar itinerario.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario
+|-
+!Condición Final del Éxito
+| Itinerario modificado exitosamente
+|-
+!Condición Final de Fallo
+| Itinerario no modificado
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Modificar Ítem” (representado por un lápiz)
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Modificar Ítem” (representado por un lápiz)
+# El sistema despliega los itinerarios existentes
+# El usuario selecciona el itinerario a modificar
+# El sistema despliega los campos de información a llenar por el usuario
+# El usuario llena los campos deseados para modificar el itinerario
+# El usuario presiona el botón para aceptar, representado por un check
+# Itinerario modificado exitosamente
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A. Fallo en el sistema.
+      4-A1. Se muestra mensaje de error “No se pudo modificar itinerario, intente de nuevo más tarde”
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+<br>
+
+{| 
+!Caso de Uso
+|CU_05_06: Consultar itinerario(s).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario
+|-
+!Condición Final del Éxito
+|Se muestra el(los) itinerario(s)
+|-
+!Condición Final de Fallo
+|Error en la consulta de itinerario(s)
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Itinerario” en el menú lateral
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Itinerario” en el menú lateral
+# Se muestra el(los) itinerario(s) del usuario.
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. No hay itinerario(s) registrado(s).
+     1-A1. El sistema despliega una vista que le informa que no hay itinerarios registrados, 
+      se muestra un botón para crear un itinerario (representado por un símbolo +).
+1-B. Hubo un error y el(los) itinerario(s) no fueron consultados.
+     1-B1. El sistema detecta el error.
+     1-B2. El sistema muestra mensaje informando qué error ocurrió.
+2-A. El usuario selecciona un itinerario.
+     2-A1. CU_05_07.
+2-B. El usuario selecciona un evento.
+     2-B1. CU_05_08.
+2-C. El usuario selecciona un lugar
+     2-C2. CU_05_09.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+<br>
+
+
+{| 
+!Caso de Uso
+| CU_05_07: Ordenar itinerario por fecha y/o prioridad de visita
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Consultar itinerario
+|-
+!Condición Final del Éxito
+| Se ordena y muestra itinerario filtrado por condición
+|-
+!Condición Final de Fallo
+| No se ordena ni muestra itinerario filtrado por condición
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario presiona “Ordenar”
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario presiona “Ordenar”
+# El sistema despliega un dropdown y el usuario selecciona “Por fecha” o “Por prioridad”
+# Se ordena y muestra itinerario filtrado por condición.
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. El usuario seleccionó “Por fecha” y ningún ítem tiene fecha asignada
+      2-A1. El sistema ordena el itinerario por orden de creación
+2-B. El usuario seleccionó “Por prioridad” y ningún ítem tiene prioridad asignada
+      2-B1. El sistema ordena el itinerario por orden de creación
+
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+
+<br>
+
+{| 
+!Caso de Uso
+|CU_05_08: Mostrar detalle del evento.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Consultar Itinerario
+|-
+!Condición Final del Éxito
+|Se muestran los detalles del evento
+|-
+!Condición Final de Fallo
+|No se muestran los detalles del evento
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+| El usuario selecciona un evento de la lista.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona un evento de la lista.
+# El sistema despliega una pantalla con los detalles del evento
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. Error del sistema.
+     2-A1. El sistema muestra un mensaje informativo “Ha ocurrido un error, no se puede mostrar los detalles.”
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+<br>
+
+{| 
+!Caso de Uso
+| CU_05_09: Mostrar detalle del lugar
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Consultar itinerario
+|-
+!Condición Final del Éxito
+| Se muestran los detalles del lugar turístico
+|-
+!Condición Final de Fallo
+| No se muestran los detalles del lugar turístico
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Selecciona un lugar turístico (de los que se muestran en pantalla)
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona un lugar turístico de su lista
+# El sistema despliega una pantalla con los detalles del lugar turístico seleccionado
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. Error del sistema
+      2-A1. El sistema muestra un mensaje informativo “Ha ocurrido un error, no se pueden mostrar los detalles.”
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+<br>
+
+{| 
+!Caso de Uso
+| CU_05_10: Mostrar detalle de la actividad
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Consultar itinerario
+|-
+!Condición Final del Éxito
+| Se muestran los detalles de la actividad
+|-
+!Condición Final de Fallo
+| No se muestran los detalles de la actividad
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|Selecciona una actividad (de las que se muestran en pantalla)
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona una actividad de su lista
+# El sistema despliega una pantalla con los detalles de la actividad seleccionada
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+2-A. Error del sistema
+      2-A1. El sistema muestra un mensaje informativo “Ha ocurrido un error, no se pueden mostrar los detalles.”
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+<br>
+
+
+{| 
+!Caso de Uso
+|CU_05_11: Configurar notificaciones
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario. 
+|-
+!Condición Final del Éxito
+|Se configuran exitosamente las notificaciones.
+|-
+!Condición Final de Fallo
+|Error en la configuración de notificaciones.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+| Se selecciona la opción “Configuración de Notificaciones”, representada por el símbolo de engranaje
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Se selecciona la opción “Configuración de Notificaciones”, representada por el símbolo de engranaje
+# Se muestra en pantalla las opciones de notificaciones, tanto el tipo como la frecuencia.
+# El usuario selecciona el tipo y/o frecuencia de notificaciones que se desea.
+# El usuario selecciona el botón “Aceptar”.
+# Se configuran exitosamente las notificaciones.
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A. Fallo en el sistema.
+     4-A1. Se muestra mensaje de error “Configuración fallida, intente de nuevo más tarde”.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+<br>
+
+{| 
+!Caso de Uso
+| CU_05_12: Enviar notificación(es) según la configuración
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Eventos guardados en el itinerario
+|-
+!Condición Final del Éxito
+| Notificación enviada exitosamente
+|-
+!Condición Final de Fallo
+| Fallo en el envío de la notificación
+|-
+!Actor Primario
+|*Sistema.
+|-
+!Disparador
+|Llegada de la fecha de notificación configurada
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# Llegada de la fecha de notificación configurada
+# El sistema consulta los métodos de anuncio de eventos configurados
+# El sistema genera las notificaciones
+# El sistema envía las notificaciones al usuario
+# Fin del caso de uso
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+4-A. Fallo en el envio de notificaciones
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+<br>
+
+{| 
+!Caso de Uso
+|CU_05_13: Consultar calendario con itinerario(s) integrado(s).
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Login
+# Ingresar al módulo de Itinerario. 
+|-
+!Condición Final del Éxito
+|Se muestra el calendario con itinerario integrado.
+|-
+!Condición Final de Fallo
+|No se logra mostrar el calendario.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+| El usuario selecciona el icono del calendario.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el icono del calendario.
+# Se muestra el calendario con el itinerario del usuario integrado
+# El usuario consulta una fecha para ver los eventos y/o lugares turísticos correspondientes.
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. Hubo un error y el calendario no fue consultado.
+      1-A1. El sistema detecta el error.
+      1-A2. El sistema muestra mensaje informando qué error ocurrió.
+      1-A3. El sistema regresa a la página de inicio de la sección “Itinerario”.
+3-A. No hay evento o lugar turístico en la fecha seleccionada.
+      3-A1. Se despliega una lista vacía de ítems.
+3-B. El usuario procede a configurar el calendario
+      3-B1. CU_05_13.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+<br>
+
+{| 
+!Caso de Uso
+| CU_05_14: Configurar (o modificar) calendario
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Consultar Calendario
+|-
+!Condición Final del Éxito
+| Calendario configurado exitosamente
+|-
+!Condición Final de Fallo
+| Calendario no configurado
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona el icono de editar representado por un lápiz
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el icono de editar representado por un lápiz
+# Se despliegan los itinerarios en pantalla
+# El usuario escoge el itinerario(s) que quiere que se reflejen en el calendario
+# El calendario es configurado exitosamente
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1-A. No hay itinerarios creados
+      1-A1. El sistema muestra un mensaje informativo “Ha ocurrido un error, no se pueden mostrar los detalles.”
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+
+<br>
+
+{| 
+!Caso de Uso
+|CU_05_15: Configurar vista del calendario.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Consultar Calendario. 
+|-
+!Condición Final del Éxito
+|Vista del calendario modificada exitosamente
+|-
+!Condición Final de Fallo
+|Vista del calendario no modificada exitosamente.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+| El usuario selecciona el icono representado con forma que se desea adaptar la vista
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el icono representado con la forma que se desea adaptar la vista.
+# La vista del calendario se modifica según botón presionado.
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
