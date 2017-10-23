@@ -112,7 +112,7 @@ se accede a la opción de “Editar” con el ícono de un lápiz para poder edi
 |El administrador podrá visualizar el listado de las categorías y subcategorías existentes en el sistema.
 |-
 !Condición Final de Fallo
-|El administrador no podrá visualizar ningún listado correspondiente a las categorías existentes en el sistema.
+|El administrador no podrá visualizar ningún listado correspondiente a las <br>categorías existentes en el sistema.
 |-
 !Actor Primario
 |*Administrador
@@ -124,17 +124,15 @@ se accede a la opción de “Editar” con el ícono de un lápiz para poder edi
 |-
 |colspan="2"|
 # El administrador accede al sitio web del Back Office.
-# Se accede a la opción en el menú lateral, que corresponde a las “Categorías”, 
-desplegando varias opciones, se accede a la opción “Ver Categorías”.
-# El administrador podrá visualizar una tabla con todas las categorías existentes actualmente.
+# Se accede a la opción en el menú lateral, que corresponde a las “Categorías”, <br>desplegando varias opciones, se accede a la opción “Ver Categorías”.
+# El administrador podrá visualizar una tabla con todas <br>las categorías existentes actualmente.
 
 |-
 !colspan="2"|Subvariación
 |-
 |colspan="2"|
- 3.1.  El administrador selecciona una categoría de la lista y para visualizar las subcategorías 
-presiona la opción de “Listar Subcategorías”, en el ícono de texto. 
- 3.2. El administrador podrá visualizar un listado de subcategorías relacionadas a la categoría que previamente seleccionó.
+3.1.  El administrador selecciona una categoría de la lista y <br> para visualizar las subcategorías presiona la opción de “Listar Subcategorías”,<br> en el ícono de texto. 
+3.2. El administrador podrá visualizar un listado de subcategorías <br> relacionadas a la categoría que previamente seleccionó.
 
 |-
 !colspan="2"|Planificación
