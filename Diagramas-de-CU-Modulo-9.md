@@ -1,1 +1,1 @@
-**Módulo para la gestión de Categorías.**
+![](http://i66.tinypic.com/qou7x1.jpg)
