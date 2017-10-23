@@ -1,6 +1,17 @@
 A continuación se presentan los requerimientos funcionales divididos por módulos
 
 ## Módulo 1
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CT_RF_01_01 | El sistema permitirá a los usuarios registrarse directamente desde la aplicación  mediante el formulario desplegado al presionar link de registro. | Alta |
+| CT_RF_01_02 | El sistema enviara vía correo electrónico un link para que el usuario valide su registro en el sistema.	| Alta |
+| CT_RF_01_03 | El sistema permitirá a los usuarios realizar el ingreso mediante un inicio de sesión con su perfil de Facebook.| Alta |
+| CT_RF_01_04 | El sistema también permitirá a los usuarios realizar el ingreso mediante un inicio de sesión con su perfil de Google plus.	| Alta | 
+| CT_RF_01_05 |El sistema también permitirá a los usuarios realizar ingreso mediante su correo electrónico o nombre de usuario y contraseña si estos han completado el proceso de registro y verificación previamente.	| Alta |
+| CT_RF_01_06 | El sistema permitirá a los usuarios recuperar su contraseña mediante un link enviado vía correo electrónico. | Alta |
+| CT_RF_01_07 | La página de Homepage mostrara un menú para acceder a los otros módulos del sistema. | Alta |
+| CT_RF_01_08 | La página de Homepage mostrara al usuario el lugar turístico más cercano a él según sus gustos.	| Alta |
+| CT_RF_01_09 | La página de Homepage mostrara al usuario el evento más próximo a ocurrir según sus gustos. | Alta |
 
 ## Módulo 2
 | Identificador | Requerimiento | Prioridad |
