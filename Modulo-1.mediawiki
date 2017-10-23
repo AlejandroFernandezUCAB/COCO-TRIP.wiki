@@ -179,7 +179,7 @@ El usuario:
 |* El Usuario.
 |-
 !Disparador
-|El usuario selecciona la opción “¿ha olvidado su contraseña?"
+|El usuario selecciona la opción ¿ha olvidado su contraseña?
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
