@@ -2,6 +2,37 @@
 
 ## Perspectiva del Producto
 
+El producto es un sistema autónomo e independiente que no interviene ni forma parte de un sistema externo. A continuación, se describirán ciertas funcionalidades y partes del producto para facilitar su uso y la comprensión del mismo. 
+
+•	Interfaces del Sistema: a continuación se presenta una lista de todas las interfaces con las que interactuara el usuario al momento de usar el sistema.
+
+o	Interfaz de login
+o	Interfaz de registro
+o	Interfaz de recuperar contraseña
+o	Interfaz de página de inicio
+o	Interfaz de perfil de usuario
+o	Interfaz de edición de datos personales
+o	Interfaz de ingreso de preferencias
+o	Interfaz de configuración del sistema
+o	Interfaz de borrado de cuenta
+o	Interfaz lista de amigos
+o	Interfaz perfil de amigo
+o	Interfaz de búsqueda de amigo
+o	interfaz de perfil de amigo por agregar
+o	interfaz de grupos de amigos
+o	interfaz para crear y gestionar grupos
+o	interfaz de para gestionar itinerarios
+o	interfaz de chat con amigos
+o	interfaz para crear y gestionar categorías de lugares turísticos y eventos.
+
+•	Interfaces con el usuario:
+
+Las interfaces están diseñadas para presentar un desplazamiento lógico e intuitivo por parte del usuario a través de ellas. Todo esto para que el tiempo que le tome al usuario aprender a usar el sistema sea corto. Además de que se adaptan a las pantallas de los dispositivos del usuario. 
+
+•	Interfaces con el software:
+El sistema solo interactúa con los sistemas de Google plus o Facebook en caso que el usuario escoja hacer su login en el sistema COCO-TRIP mediante la autenticación con respecto a Facebook o Google plus. Una vez que Facebook o Google plus autentiquen al usuario, este pasara a la página de inicio para continuar su interacción con el sistema. 
+
+
 ## Funciones del Producto
 
 El producto tiene la función de facilitarle a un usuario vivir una experiencia turística de alta calidad cuando este realice un viaje.
