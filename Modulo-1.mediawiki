@@ -1,4 +1,57 @@
+== Casos de Uso - Módulo 1 ==
+== Modulo de ingreso y gestion de registro de usuario ==
+=== CU_01_01 ===
 
+{| 
+!Caso de Uso
+|CU_01_01: Registrarse.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+|-
+!Condición Final del Éxito
+|El usuario es registrado en el sistema.
+|-
+!Condición Final de Fallo
+|El usuario no es registrado en el sistema.
+|-
+!Actor Primario
+|*El Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción de registrarse.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+El usuario:
+#Entra al registro de usuario
+#Ingresa su nombre de usuario.
+#Ingresa su correo.
+#Ingresa su contraseña.
+#confirma contraseña.
+#Ingresa su nombre.
+#Ingresa su apellido.
+#Ingresa su fecha de nacimiento.
+#Ingresa su Género.
+#Selecciona una foto de perfil.
+#selecciona la opción registrar.
+El sistema:
+#El usuario queda guardado en el sistema.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El sistema indica que no se pudo realizar la acción.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
 
 
 
