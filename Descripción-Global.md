@@ -58,7 +58,7 @@ Por último, también permitirá contactar y buscar amigos dentro del software p
 
 
 ## Características del Usuario
-a) Usuarios con telefonos inteligentes y sistema operativo "Android" o "IOS"
+a) Usuarios con telefonos inteligentes y sistema operativo "Android".
 <br>
 b) Usuarios interesados en "lugares turisticos" a visitar y "Eventos" a disfrutar 
 ## Restricciones
