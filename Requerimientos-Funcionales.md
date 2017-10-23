@@ -19,6 +19,13 @@ A continuación se presentan los requerimientos funcionales dividos por módulos
 ## Módulo 5
 
 ## Módulo 6
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CT_RF_06_01 | El sistema deberá permitir al usuario iniciar un chat o conversación con sus amigos y grupos y enviar mensajes a través de éstos | Alta |
+| CT_RF_06_02 | El sistema deberá permitir al usuario eliminar cualquier chat o conversación que haya abierto | Media |
+| CT_RF_06_03 | El sistema deberá permitir al usuario editar los mensajes enviados por él y eliminar cualquier mensaje en cada conversación que haya abierto | Baja |
+| CT_RF_06_04 | El sistema deberá permitir al usuario identificar a otros usuarios en el chat y sus roles | Media |
+| CT_RF_06_05 | El sistema deberá permitir al usuario visualizar el historial de mensajes de cada conversación, visualizar el tiempo en el que son recibidos o enviados y su estado una vez enviado | Alta |
 
 ## Módulo 7
 | Identificador | Requerimiento | Prioridad |
