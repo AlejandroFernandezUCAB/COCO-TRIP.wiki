@@ -1,7 +1,7 @@
 
 {| 
 !Caso de Uso
-|CU_02_01: Modificar datos presonales
+|CU_02_03: Modificar Datos Personales
 |-
 !colspan="2"|Precondiciones
 |-
@@ -165,6 +165,7 @@
 |colspan="2"|
 # El usuario modifica una configuración.
 # El sistema actualiza el estado de la configuración modificada en la interfaz.
+# El sistema envía una notificación indicando que la operación fue exitosa.
 # El CU termina.
 
 |-
