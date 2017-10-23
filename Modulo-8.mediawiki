@@ -1,0 +1,461 @@
+{| 
+!Caso de Uso
+|CU_08_01: Crear Localidad
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+|-
+!Condición Final del Éxito
+|Usuario registra una localidad con èxito.
+|-
+!Condición Final de Fallo
+|No se pueda registrar la localidad.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botòn “CREAR”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario ingresa al sitio web.
+# El sistema despliega la pàgina principal.
+# El usuario selecciona la opciòn: “Localidades”.
+# El sistema despliega las opciones: Localidades.
+# El usuario selecciona la opciòn CREAR.
+# El usuario ingresa los datos de la localidad a agregar.
+# El sistema muestra un mensaje de confirmaciòn de localidad agregada.
+# El usuario finaliza la creaciòn de la localidad.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. El usuario cancela el registro y regresa al home page.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_02: Eliminar Localidad
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Localidad Existente.
+# Haber consultado una localidad.
+|-
+!Condición Final del Éxito
+|Usuario elimina una localidad exitosamente.
+|-
+!Condición Final de Fallo
+|Usuario no puede eliminar la localidad deseada.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botòn “eliminar localidad”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario ingresa al sitio web.
+# El sistema despliega la pàgina principal.
+# El usuario selecciona la opciòn: “Localidades”.
+# El sistema despliega las opciones de localidades.
+# El usuario selecciona la opción “Buscar”.
+# El usuario consulta la localidad.
+# El usuario selecciona la localidad a eliminar.
+# El usuario selecciona la opciòn: “Eliminar”
+# El sistema muestra mensaje con confirmaciòn de localidad eliminada
+# El usuario finaliza la eliminaciòn de la localidad
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. El usuario cancela la operación.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_03: Listar Localidades
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a internet.
+# Localidad Existente.
+|-
+!Condición Final del Éxito
+|Usuario puede visualizar las localidades existentes.
+|-
+!Condición Final de Fallo
+|Usuario no puede visualizar las localidades existentes.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona la opción “Localidades”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario ingresa al sitio web.
+# El sistema despliega la pàgina principal.
+# El usuario selecciona la opciòn: “Localidades”.
+# El sistema despliega las opciones disponibles.
+# El usuario selecciona la opción Ver todos.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# Eliminar Localidad.
+# Mostrar Localidad.
+# Editar Localidad.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_04: Información de Localidad Seleccionada
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Localidad Existente.
+# Seleccionar una localidad.
+|-
+!Condición Final del Éxito
+|Usuario puede visualizar las información de la localidad elegida
+|-
+!Condición Final de Fallo
+|Usuario no puede visualizar la información de la  localidad elegida.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona la localidad a "Buscar".
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario ingresa al sitio web.
+# El sistema despliega la pàgina principal.
+# El usuario selecciona la opciòn: “Localidades”.
+# El sistema despliega las opciones de Localidades.
+# El usuario selecciona la localidad a buscar.
+# El sistema muestra la información de la localidad seleccionada.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# Actualizar información.
+# Eliminar Localidad
+# El usuario selecciona la opción Volver.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_05: Editar Localidad
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Localidad Existente.
+# Haber consultado una localidad.
+|-
+!Condición Final del Éxito
+|Usuario puede actualizar los datos de una localidad existente.
+|-
+!Condición Final de Fallo
+|Usuario no logra actualizar ningùn dato de la localidad existente.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botòn: “EDITAR Localidad”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opciòn: “EDITAR localidad”.
+# El usuario modifica la informaciòn que desea actualizar.
+# El usuario presiona el botón “Confirmar Cambios”
+# Fin del caso de uso. 
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# Seleccionar cancelar y retornar a las localidades.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+
+{| 
+!Caso de Uso
+|CU_08_06: Crear Evento
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Localidad Existente.
+|-
+!Condición Final del Éxito
+|Usuario registra un Evento en una Localidad con éxito.
+|-
+!Condición Final de Fallo
+|No se puede registrar el evento.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botón “crear evento”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario ingresa al sitio web.
+# El sistema despliega la página principal.
+# El usuario selecciona la opciòn: “Eventos”.
+# El sistema despliega las opciones de Eventos.
+# El usuario selecciona la opción ”CREAR”.
+# El usuario ingresa los datos del evento a agregar.
+# El usuario selecciona la categoría y el lugar.
+# El sistema muestra un mensaje de confirmación de evento agregado.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario cancela la operación
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+
+{| 
+!Caso de Uso
+|CU_08_07: Eliminar Evento
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Evento Existente
+# Haber consultado un evento
+|-
+!Condición Final del Éxito
+|Usuario elimina un evento exitosamente.
+|-
+!Condición Final de Fallo
+|Usuario no puede eliminar el evento deseado.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botòn “eliminar evento”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona el evento a eliminar.
+# El usuario selecciona la opciòn: “Eliminar”
+# El sistema muestra mensaje con confirmaciòn de Evento eliminado.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# Cancelar eliminación y retornar a página anterior.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_08: Filtrar Eventos por Categoría
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Evento Existente
+|-
+!Condición Final del Éxito
+|Usuario puede visualizar los eventos existentes por Categorías
+|-
+!Condición Final de Fallo
+|Usuario no puede visualizar los eventos/Categorías existentes.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botón Buscar Eventos.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario ingresa al sitio web.
+# El sistema despliega la pàgina principal.
+# El usuario selecciona la opciòn: “Eventos”.
+# El sistema despliega las opciones de Eventos.
+# El usuario selecciona Buscar
+# El usuario selecciona la Categoría de interés.
+# El sistema despliega la lista de Eventos de dicha categoría.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# Eliminar evento.
+# Modificar evento.
+# El usuario selecciona la opción Volver.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_09: Información de Evento Seleccionado
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Evento Existente
+|-
+!Condición Final del Éxito
+|Usuario puede visualizar la información del evento elegido.
+|-
+!Condición Final de Fallo
+|Usuario no puede visualizar la información del  evento elegido.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el evento a buscar.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la categoría de interés.
+# El sistema despliega las categorías.
+# El usuario selecciona la categoría.
+# El sistema despliega la lista de eventos
+# El usuario selecciona el botón de “Mostrar”
+# El sistema muestra la información del evento seleccionado.
+# Fin del caso de uso.
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# Modificar información.
+# Eliminar evento 
+# El usuario selecciona la opción Volver.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_08_10: Modificar Evento 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión de Red.
+# Evento Existente
+|-
+!Condición Final del Éxito
+|Usuario puede actualizar los datos de un evento existente.
+|-
+!Condición Final de Fallo
+|Usuario no logra actualizar ningùn dato del evento existente.
+|-
+!Actor Primario
+|*Administrador.
+|-
+!Disparador
+|El usuario selecciona el botòn: “Actualizar Evento”.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opciòn: “Modificar”.
+# El usuario modifica la informaciòn que desea actualizar.
+# El usuario presiona el botón “Confirmar Cambios”
+# Fin del caso de uso
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+# El usuario selecciona la opción Volver.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
