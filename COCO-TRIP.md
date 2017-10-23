@@ -37,7 +37,6 @@ COCO-TRIP posee un módulo para la gestión de eventos y actividades que busca f
 •	 Disminuir los tiempos de búsqueda de eventos y sitios turísticos cercanos.
 
 * ### Módulo para la gestión de del itinerario
-<br>
 COCO-TRIP contará con un módulo para la gestión del itinerario, el cual ofrecerá varias funcionalidades que podrán ser utilizadas por el usuario final del producto, entre las cuales estarán: la gestión del itinerario, como lo indica el nombre del módulo, que abarca la consulta, creación, modificación y eliminación del mismo; y la posibilidad de agregar, quitar y consultar el detalle de eventos, actividades o lugares turísticos. 
 <br>
 Igualmente, se dispondrá de un calendario en el cual estarán marcadas las fechas que contengan algún tipo de actividad registrada. Y será configurable, posibilitando la selección de los itinerarios que se quieren reflejar en el mismo, así como también la modificación del formato de vista (por día, semana, mes o año). 
