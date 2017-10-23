@@ -6,6 +6,15 @@
 El sistema presentará un conjunto de funcionalidades que permitirán a los usuarios de una manera eficiente e intuitiva manejar el desarrollo turístico y la información de eventos. Este se encontrará dividido en varios módulos los cuales presentarán funciones específicas.
 
 * ### Módulo de ingreso y gestión de registro de usuario y página inicial
+COCO-TRIP tiene un módulo para la gestión del registro e inicio de sesión de los usuarios, así como una página de “Home page” que le permitirán a los usuarios realizar las acciones descritas a continuación:
+•	El módulo permitirá a los usuarios registrarse en el sistema, lo que es recopilar sus datos para que sea posible autenticarlo.
+•	El modulo le permitirá al usuario generar una contraseña y un nombre de usuario único.
+•	El modulo permitirá al usuario iniciar sesión en el sistema mediante su correo o nombre de usuario y su contraseña
+•	El módulo permitirá a los usuarios iniciar sesión en el sistema mediante su perfil de Facebook.
+•	El módulo permitirá a los usuarios iniciar sesión en el sistema mediante su perfil de Google plus.
+•	El modulo permitirá a aquellos usuarios que generaron una contraseña y nombre de usuario mediante el registro, recuperar dicha contraseña en caso de que la olvidaran.
+•	El modulo permitirá a los usuarios desplegar en la página de “inicio” un menú para navegar por los otros módulos a los que los usuarios tengan acceso, además de mostrarle el evento más próximo a ocurrir y el lugar turístico más cercano a él. Tomando en cuenta sus preferencias. 
+
 * ### Módulo para la gestión del perfil del usuario y sus preferencias
 COCO-TRIP tiene un módulo para la gestión del perfil del usuario y sus preferencias. Este módulo tiene como propósito permitir a los usuarios editar sus datos y preferencias en cualquier momento, además de poder borrar su cuenta si este lo desea. Entre las diversas funcionalidades que tiene este módulo, el usuario podrá editar datos sus datos personales como su nombre, apellido, su fecha de nacimiento, su género, su foto y además podrá cambiar su contraseña. A su vez el usuario podrá editar sus preferencias, ya que estas son primordiales a la hora de darle sugerencias de eventos o sitios turísticos.  Otra funcionalidad de este módulo es que el usuario podrá modificar la configuración del sistema, aquí podrá gestionar sus cuentas vinculadas. Este módulo también le permitirá al usuario borrar su cuenta si este lo desea.
 * ### Módulo para la gestión de amistades y grupos
