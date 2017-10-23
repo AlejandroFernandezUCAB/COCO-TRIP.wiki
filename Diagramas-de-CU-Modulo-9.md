@@ -1,1 +1,1 @@
-Aqui se colocan los diagramas
+**Módulo para la gestión de Categorías.**
