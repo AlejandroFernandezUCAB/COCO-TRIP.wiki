@@ -2,6 +2,14 @@
 
 ## Interfaces Externas 
 
+El sistema COCO-TRIP hara uso de diversas interfaces de terceros para el cumplimiento de los requerimientos que involucran a este sistema. Dichas interfaces son:
+
+* **Api de Google:** Esta api se usara tanto para pertmitir al usuario el ingreso a la aplicacion a traves del servicio de login, como para mostrar diversos sitios del mundo a traves del servicio de google maps.
+
+* **Api de Facebook:** Esta api de usara para permitir a los usuario la posibilidad del ingreso a la aplicacion a traves del login con facebook.
+
+* **PostgreSQL:** Esta sera la base de datos usada por el sistema.
+
 ## Requisitos del Desarrollo
 
 A continuación se muestran los requerimientos para el desarrollo del sistema COCO-TRIP. Posterior a un análisis de las principales características asociadas al sistema, se estableció lo siguiente: 
