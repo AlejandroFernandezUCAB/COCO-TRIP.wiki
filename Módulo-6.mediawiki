@@ -1,0 +1,266 @@
+
+{| 
+!Caso de Uso
+|CU_06_01: Iniciar Chat
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a Internet.
+# Sesión de usuario iniciada.
+# El usuario debe tener agregado por lo menos un amigo o grupo.
+|-
+!Condición Final del Éxito
+|Ingreso del Usuario a la ventana chat.
+|-
+!Condición Final de Fallo
+|El usuario no logre ingresar a la ventana de chat.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona un amigo o grupo con quien desea iniciar un chat, si el usuario ya tiene chats iniciados este puede ir al tab de chats y seleccionarlo directamente.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona a un amigo o grupo con quien desea iniciar un chat, si ya posee chats iniciados puede seleccionarlo directamente en el tab de chats.
+# El sistema abre la ventana chat donde podrá visualizar sus mensajes, escribir, eliminarlos o modificarlos.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. Si el usuario no tiene chats abiertos, en el tab de chats se mostrará un mensaje informativo “No tienes chats disponibles”.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_06_02: Eliminar Chat
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a Internet.
+# Sesión de usuario iniciada.
+# El usuario debe tener agregado por lo menos un amigo o grupo.
+|-
+!Condición Final del Éxito
+|El usuario pudo eliminar el chat deseado.
+|-
+!Condición Final de Fallo
+|El usuario no logre eliminar el chat.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona el chat que desea eliminar por medio segundo, selecciona la opción del menú desplegado y confirma la opción.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona un chat que desea eliminar por medio segundo, presentando un menú de opciones.
+# El sistema abrirá una ventana emergente requiriendo una confirmación del usuario al solicitar la opción de eliminación.
+# El chat se eliminará del tab de chats, con su historial por parte del cliente del usuario.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_06_03: Eliminar Mensaje
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a Internet.
+# Sesión de usuario iniciada.
+# El usuario debe tener iniciado un chat y estar dentro del mismo.
+# El usuario debe tener por lo menos un mensaje enviado o recibido.
+|-
+!Condición Final del Éxito
+|El usuario pudo eliminar el mensaje deseado.
+|-
+!Condición Final de Fallo
+|El usuario no logre eliminar el mensaje.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona el mensaje que desea eliminar por medio segundo y selecciona la opción eliminar mensaje, posteriormente confirma la acción.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona un mensaje que desea eliminar por medio segundo.
+# El sistema abrirá un menú desplegable y selecciona la opción eliminar mensaje.
+# El sistema desplegará una ventana emergente en donde se requiere una confirmación del usuario.
+# En el chat se eliminará el mensaje de manera local.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. Si hay un problema de conexión, se desplegará una ventana emergente informando al usuario que el mensaje no pudo ser eliminado.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_06_04: Editar Mensaje
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a Internet.
+# Sesión de usuario iniciada.
+# El usuario debe tener iniciado un chat y estar dentro del mismo.
+# El usuario debe tener por lo menos un mensaje enviado o recibido.
+|-
+!Condición Final del Éxito
+|El usuario puede modificar el mensaje deseado.
+|-
+!Condición Final de Fallo
+|El usuario no logre modificar el mensaje.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona el mensaje que desea modificar por medio segundo y selecciona la opción modificar mensaje, posteriormente confirma la acción y edita el mensaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona un mensaje que desea modificar por medio segundo.
+# El sistema abrirá un menú desplegable y selecciona la opción modificar mensaje.
+# El sistema desplegará un cuadro de texto con el mensaje escrito donde se podrá modificar y un teclado con que se ingresara la información.
+# En el chat se modificara el mensaje; el mensaje se modificará tanto en el cliente como en la base de datos y su en su contenido notificara que ocurrió una modificación.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. Si hay un problema de conexión con la base de datos, se desplegará una ventana emergente informando al usuario que el mensaje no pudo ser modificado.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Media
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_06_05: Escribir Mensaje
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a Internet.
+# Sesión de usuario iniciada.
+# El usuario debe tener iniciado un chat y estar dentro del mismo.
+|-
+!Condición Final del Éxito
+|El usuario pudo escribir su mensaje.
+|-
+!Condición Final de Fallo
+|El usuario no logre escribir su mensaje.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción escribir mensaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción escribir mensaje.
+# El sistema desplegará un teclado donde podrá ingresar la información y un cuadro de texto donde visualizará la misma.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. El usuario podrá cancelar el mensaje escrito presionando la opción “Atrás”..
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
+{| 
+!Caso de Uso
+|CU_06_06: Enviar Mensaje
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+# Conexión a Internet.
+# Sesión de usuario iniciada.
+# El usuario debe tener iniciado un chat y estar dentro del mismo.
+# El usuario debe haber seleccionado la opción escribir mensaje y tener por lo menos un carácter escrito.
+|-
+!Condición Final del Éxito
+|El usuario puede enviar su mensaje.
+|-
+!Condición Final de Fallo
+|El usuario no logre enviar su mensaje.
+|-
+!Actor Primario
+|*Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción enviar mensaje.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+# El usuario selecciona la opción enviar mensaje.
+# El usuario visualiza en el chat su mensaje y su estado actual.
+# Fin del caso de uso.
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+1. .El usuario será notificado si hubo algún problema en la conexión y su mensaje no pudo ser enviado.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
