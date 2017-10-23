@@ -44,13 +44,8 @@ El sistema:
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-#El sistema indica que no se pudo realizar la acción.
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 
+#El sistema muestra un mensaje informativo y detallado de algún error que se haya presentado en un campo lo cual no permite finalizar el registro hasta que se corrija.
+|- 
 |}
 
 
