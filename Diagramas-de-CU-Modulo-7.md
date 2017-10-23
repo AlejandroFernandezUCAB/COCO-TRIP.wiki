@@ -1,10 +1,10 @@
 ## Diagrama de CU General del Modulo 7
 
-![](https://lh5.googleusercontent.com/XzM16ko1FQ3xVmPwUVaOht9yTEqZpp1fLL549ow5i5tnZUfyLV52HFegkCIaf6GGvHwtKxSNXwnK4xQ=w1366-h588-rw)
+![](http://i68.tinypic.com/2u4r6no.jpg)
 
 ## Diagrama de CU Detalle de Consultar Lugares Turísticos
 
-![](https://lh3.googleusercontent.com/0V1B-RRUie6OOzLeN_pWexaXY0hcsJ87Sjp3BY80MWXY7EqxlSA9VlryiRhvE3sn_tcDJuM_szxryQw=w1366-h588)
+![](http://i63.tinypic.com/xms7xc.jpg)
 
 ## Diagrama de CU Detalle de Agregar Lugar Turístico
 
