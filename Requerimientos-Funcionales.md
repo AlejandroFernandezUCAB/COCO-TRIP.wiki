@@ -28,6 +28,16 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 ## Módulo 4
 
 ## Módulo 5
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CT_RF_05_01 | El sistema deberá permitir al usuario agregar y eliminar eventos, actividades o lugares de un itinerario. | Alta |
+| CT_RF_05_02 | El sistema deberá permitir al usuario crear, modificar, eliminar y consultar itinerarios. | Alta |
+| CT_RF_05_03 | El sistema deberá permitir al usuario consultar los detalles de un evento, lugar, o actividad de un itinerario determinado. | Media |
+| CT_RF_05_04 | El sistema deberá permitir al usuario configurar las notificaciones de los eventos, actividades y lugares turísticos de los itinerarios. | Media |
+| CT_RF_05_05 | El sistema deberá enviar las notificaciones al usuario según su configuración. | Media |
+| CT_RF_05_06 | El sistema deberá permitir al usuario consultar el calendario con sus itinerarios integrados.  | Alta |
+| CT_RF_05_07 | El sistema deberá permitir al usuario configurar el calendario, seleccionando los itinerarios que desea mostrar en el mismo. | Alta |
+| CT_RF_05_08 | El sistema deberá permitir al usuario configurar la vista del calendario (dia, semana, mes o año). | Media |
 
 ## Módulo 6
 | Identificador | Requerimiento | Prioridad |
