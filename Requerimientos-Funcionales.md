@@ -47,6 +47,12 @@ A continuación se presentan los requerimientos funcionales divididos por módul
 | CT_RF_07_04 | El sistema permitirá consultar la lista de lugares turísticos registrados, así como la información detallada de cada uno, incluyendo cada actividad asociada al mismo. | Alta |
 
 ## Módulo 8
+| Identificador | Requerimiento | Prioridad |
+| --- | --- | --- |
+| CT_RF_08_01 | El sistema permitirà al administrador la gestión de Localidades. | Alta |
+| CT_RF_08_02 | El sistema permitirá listar las localidades con su respectiva información. | Media|
+| CT_RF_08_03 | El sistema permitirà al usuario la gestión de eventos. | Alta |
+| CT_RF_08_04 | El sistema permitirá listar los eventos por categorías con su respectiva información. | Media|
 
 ## Módulo 9
 | Identificador | Requerimiento | Prioridad |
