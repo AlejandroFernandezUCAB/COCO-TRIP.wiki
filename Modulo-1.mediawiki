@@ -184,26 +184,15 @@ El usuario:
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-       El usuario:
+El usuario:
 #El usuario selecciona la opción ¿ha olvidado su contraseña?
 #Escribe su dirección de correo.
 #Escoge la opción recuperar. 
-       El sistema:
+El sistema:
 #Envía un link de validación al correo suministrado.
 El usuario:
 #Recibe el link y accede al mismo, confirmando el correo suministrado y accedió al home page
-
 |-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#El usuario no puede visualizar la lista de amigos ya que no tiene ningún amigo agregado.
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 
 |}
 
 
