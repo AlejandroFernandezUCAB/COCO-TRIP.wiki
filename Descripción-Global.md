@@ -6,11 +6,20 @@
 
 ## Características del Usuario
 a) Usuarios con telefonos inteligentes y sistema operativo "Android" o "IOS"
+<br>
 b) Usuarios interesados en "lugares turisticos" a visitar y "Eventos" a disfrutar 
 ## Restricciones
 a) Conexión a internet.
+<br>
 b) Aplicación descargada.
+<br>
 ## Atención y Dependencias
+a) Se asume que los requisitos que se describen aquí son estables.
+<br>
+b) En caso de que el servidor de alojamiento no cumpla con los requerimientos establecidos, el sistema no se ejecutará de manera correcta.
+<br>
+c) Si no se cuenta con conexión a internet no se podrá actualizar o consultar la información de la aplicación.
+<br>
 
 ## Prorratear los Requisitos
 Los siguientes aspectos no están incluidos en esta versión:
