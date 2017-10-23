@@ -1,0 +1,34 @@
+CU_03_02
+Caso de Uso 	CU_03_02: Buscar Amigos
+Precondiciones
+
+    Haber iniciado sesión en la cuenta del usuario
+
+Condición Final del Éxito 	El usuario logra buscar al amigo.
+Condición Final de Fallo 	El usuario no encuentra al amigo.
+Actor Primario 	
+
+    Usuario.
+
+Disparador 	Se selecciona la opción de Amigos y buscar amigos.
+Escenario Principal de Éxito
+
+    El usuario selecciona la opción “Encontrar Amigo”, lo cual despliega un espacio donde podrá buscarlo por su nombre o nombre de usuario.
+    El sistema devuelve la lista de coincidencias.
+    El CU termina.
+
+Extensiones
+
+    El usuario no puede encontrar al amigo puesto que no existe en el sistema.
+
+Planificación
+
+    Prioridad: Alta
+    Fecha:
+
+
+
+
+
+
+
