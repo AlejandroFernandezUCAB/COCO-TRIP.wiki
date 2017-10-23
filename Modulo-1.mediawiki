@@ -123,6 +123,89 @@ El sistema:
 |- 
 |}
 
+=== CU_01_04 ===
+
+{| 
+!Caso de Uso
+|CU_01_04: Validar correo electrónico.
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Haber iniciado el proceso de registro de usuario.
+#Conexión de Red.
+|-
+!Condición Final del Éxito
+|Registro de usuario completo.
+|-
+!Condición Final de Fallo
+|Registro de usario imcompleto.
+|-
+!Actor Primario
+|*El Usuario.
+|-
+!Disparador
+|Acceso al link de validación recibido por correo electrónico.
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+El sistema:
+#Envía un link de validación al correo suministrado.
+El usuario:
+#Recibe el link y accede al mismo, confirmando el correo suministrado y accedió al home page.
+|-
+|}
+
+=== CU_01_05: ===
+
+{| 
+!Caso de Uso
+|CU_01_05: Cambio de contraseña. 
+|-
+!colspan="2"|Precondiciones
+|-
+|colspan="2"|
+#Contar con una cuenta de usuario registrada.
+#Conexión de Red
+|-
+!Condición Final del Éxito
+|El usuario tiene acceso al sistema con una nueva contraseña.
+|-
+!Condición Final de Fallo
+|No se concreta el cambio de contraseña de usuario.
+|-
+!Actor Primario
+|* El Usuario.
+|-
+!Disparador
+|El usuario selecciona la opción “¿ha olvidado su contraseña?"
+|-
+!colspan="2"|Escenario Principal de Éxito
+|-
+|colspan="2"|
+       El usuario:
+#El usuario selecciona la opción ¿ha olvidado su contraseña?
+#Escribe su dirección de correo.
+#Escoge la opción recuperar. 
+       El sistema:
+#Envía un link de validación al correo suministrado.
+El usuario:
+#Recibe el link y accede al mismo, confirmando el correo suministrado y accedió al home page
+
+|-
+!colspan="2"|Extensiones
+|-
+|colspan="2"|
+#El usuario no puede visualizar la lista de amigos ya que no tiene ningún amigo agregado.
+|-
+!colspan="2"|Planificación
+|-
+|colspan="2"|
+#Prioridad: Alta
+#Fecha: 
+|}
+
 
 
 
