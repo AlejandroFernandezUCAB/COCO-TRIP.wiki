@@ -1,15 +1,15 @@
 ## Diagrama de CU General del Modulo 7
 
-![](https://lh3.googleusercontent.com/lXoZLkud9JhEcvjuQHAFL_e0IgKm4J6WbplWo76fBl8PidCLuIBsyWcadBs5kYfJ_HwMaW3Th7wE10A=w1600-h794-rw)
+![](https://lh5.googleusercontent.com/XzM16ko1FQ3xVmPwUVaOht9yTEqZpp1fLL549ow5i5tnZUfyLV52HFegkCIaf6GGvHwtKxSNXwnK4xQ=w1366-h588-rw)
 
 ## Diagrama de CU Detalle de Consultar Lugares Turísticos
 
-![](https://lh3.googleusercontent.com/4Hg6-zvG0a-4cVi_tQsA9uUqaNZEe07lnfxjna_WT52eIyO7D3mwBpsZOfdSEpBajqYrfOHMPF9IFQs=w1600-h794)
+![](https://lh3.googleusercontent.com/0V1B-RRUie6OOzLeN_pWexaXY0hcsJ87Sjp3BY80MWXY7EqxlSA9VlryiRhvE3sn_tcDJuM_szxryQw=w1366-h588)
 
 ## Diagrama de CU Detalle de Agregar Lugar Turístico
 
-![](https://lh5.googleusercontent.com/1j6HtDEqPnsmM0m5REkczrzxKAsyMy0S8NuvQ-XLnMn760Q-U_nluE7OzXDxXXt21BzhSIkiWJOvkr0=w1600-h794)
+![](https://lh3.googleusercontent.com/hHwgzNITwRD2L_Vbki4yfm7aEIYVLjHO7GmWTVlePrFQzcNM4xDeP8WPCfqTRH_HsU7vHZdMMVDDrGI=w1366-h588)
 
 ## Diagrama de CU Detalle de Modificar Lugar Turístico
 
-![](https://lh3.googleusercontent.com/SIsz5USVLT5XoFgfbVx2q3KC9dgoKV_MXdHZ2EP25eMzOA92npZF-A_raIJ-ynwQiGr-XAl5pC9WKc8=w1600-h794)
+![](https://lh4.googleusercontent.com/V-9fB-_4dgoqwt5jWe0Dc7_O5SNRE1srR8KiQD8jTDI8iYRc6sDYzwBWs8LnQyswTxxE2VL7HPgG38Y=w1366-h588)
