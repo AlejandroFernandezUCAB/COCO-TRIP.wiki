@@ -7,6 +7,7 @@ El sistema presentará un conjunto de funcionalidades que permitirán a los usua
 
 * ### Módulo de ingreso y gestión de registro de usuario y página inicial
 COCO-TRIP tiene un módulo para la gestión del registro e inicio de sesión de los usuarios, así como una página de “Home page” que le permitirán a los usuarios realizar las acciones descritas a continuación:
+
 •	El módulo permitirá a los usuarios registrarse en el sistema, lo que es recopilar sus datos para que sea posible autenticarlo.
 •	El modulo le permitirá al usuario generar una contraseña y un nombre de usuario único.
 •	El modulo permitirá al usuario iniciar sesión en el sistema mediante su correo o nombre de usuario y su contraseña
