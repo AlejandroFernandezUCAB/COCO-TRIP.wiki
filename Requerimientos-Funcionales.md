@@ -1,4 +1,4 @@
-A continuación se presentan los requerimientos funcionales dividos por módulos
+A continuación se presentan los requerimientos funcionales divididos por módulos
 
 ## Módulo 1
 
