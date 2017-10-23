@@ -25,7 +25,8 @@
 |-
 |colspan="2"|
 # El administrador ingresa al sitio web.
-# El administrador selecciona en el menú lateral, la opción de Categorías, lo que despliega varias sub-opciones, para luego elegir la opción “Añadir”.
+# El administrador selecciona en el menú lateral, la opción de Categorías, lo que despliega varias sub-opciones, 
+#para luego elegir la opción “Añadir”.
 # El administrador podrá  agregar una nueva categoría, colocando el nombre de la misma, la descripción general.
 # El administrador agrega la categoría con su información relacionada, al presionar “Agregar Categoría”.
 #Fin del caso de uso.
@@ -34,8 +35,10 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-  3. El administrador selecciona una Categoría Superior: La categoría a agregar es una subcategoría, teniendo como categoría padre o superior, la señalada en el campo “Categoría Superior”
-  4. El administrador agrega la subcategoría con su información relacionada, al presionar “Agregar Categoría”.
+  3. El administrador selecciona una Categoría Superior: La categoría a agregar es una subcategoría, 
+teniendo como categoría padre o superior, la señalada en el campo “Categoría Superior”
+  4. El administrador agrega la subcategoría con su información relacionada, 
+al presionar “Agregar Categoría”.
 
 |-
 !colspan="2"|Planificación
@@ -72,9 +75,12 @@
 |-
 |colspan="2"|
 #Acceder al sitio web del back office.
-#Elegir la opción de Categorías en el menú lateral, el cual despliega varias opciones, para elegir la opción “Ver Categorías”.
-#En el listado de todas las categorías, cada una de ellas muestra un listado de opciones, acceder a la opción de “Editar” con el ícono de un lápiz.
-#El administrador podrá editar el nombre de la categoría, su descripción y si desea convertirla en una subcategoría, puede moverla o asignarla a otra categoría.
+#Elegir la opción de Categorías en el menú lateral, el cual despliega varias opciones,
+para elegir la opción “Ver Categorías”.
+#En el listado de todas las categorías, cada una de ellas muestra un listado de opciones, 
+acceder a la opción de “Editar” con el ícono de un lápiz.
+#El administrador podrá editar el nombre de la categoría, su descripción 
+y si desea convertirla en una subcategoría, puede moverla o asignarla a otra categoría.
 #El administrador guarda los cambios realizados.
 #Fin del caso de uso.
 
@@ -83,7 +89,8 @@
 |-
 |colspan="2"|
 3.1. Para editar las subcategorías, se selecciona en el listado, la opción de “Listar Subcategorías”. 
-3.2 Se mostrará el listado de subcategorías, las cuales poseen un listado de opciones, se accede a la opción de “Editar” con el ícono de un lápiz para poder editarla.
+3.2 Se mostrará el listado de subcategorías, las cuales poseen un listado de opciones, 
+se accede a la opción de “Editar” con el ícono de un lápiz para poder editarla.
 
 |-
 !colspan="2"|Planificación
@@ -119,14 +126,16 @@
 |-
 |colspan="2"|
 # El administrador accede al sitio web del Back Office.
-# Se accede a la opción en el menú lateral, que corresponde a las “Categorías”, desplegando varias opciones, se accede a la opción “Ver Categorías”.
+# Se accede a la opción en el menú lateral, que corresponde a las “Categorías”, 
+desplegando varias opciones, se accede a la opción “Ver Categorías”.
 # El administrador podrá visualizar una tabla con todas las categorías existentes actualmente.
 
 |-
 !colspan="2"|Subvariación
 |-
 |colspan="2"|
- 3.1.  El administrador selecciona una categoría de la lista y para visualizar las subcategorías presiona la opción de “Listar Subcategorías”, en el ícono de texto. 
+ 3.1.  El administrador selecciona una categoría de la lista y para visualizar las subcategorías 
+presiona la opción de “Listar Subcategorías”, en el ícono de texto. 
  3.2. El administrador podrá visualizar un listado de subcategorías relacionadas a la categoría que previamente seleccionó.
 
 |-
@@ -164,9 +173,11 @@
 |-
 |colspan="2"|
 # El administrador accede al sitio web del Back Office.
-# Se accede a la opción en el menú lateral, que corresponde a las “Categorías”, desplegando varias opciones, se accede a la opción “Ver Categorías”.
+# Se accede a la opción en el menú lateral, que corresponde a las “Categorías”, 
+desplegando varias opciones, se accede a la opción “Ver Categorías”.
 # El administrador podrá visualizar una tabla con todas las categorías.
-# En la tabla, existe un opción (tipo check) que permite visualizar el estatus de la categoría y a su vez, modificarlo.
+# En la tabla, existe un opción (tipo check) que permite visualizar el estatus de la categoría 
+y a su vez, modificarlo.
 # El administrador modifica el estatus de la categoría según lo desea.
 
 |-
