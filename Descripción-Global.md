@@ -6,23 +6,40 @@ El producto es un sistema autónomo e independiente que no interviene ni forma p
 
 •	Interfaces del Sistema: a continuación se presenta una lista de todas las interfaces con las que interactuara el usuario al momento de usar el sistema.
 
-o	Interfaz de login
-o	Interfaz de registro
-o	Interfaz de recuperar contraseña
-o	Interfaz de página de inicio
-o	Interfaz de perfil de usuario
-o	Interfaz de edición de datos personales
-o	Interfaz de ingreso de preferencias
-o	Interfaz de configuración del sistema
-o	Interfaz de borrado de cuenta
-o	Interfaz lista de amigos
-o	Interfaz perfil de amigo
-o	Interfaz de búsqueda de amigo
-o	interfaz de perfil de amigo por agregar
-o	interfaz de grupos de amigos
-o	interfaz para crear y gestionar grupos
-o	interfaz de para gestionar itinerarios
-o	interfaz de chat con amigos
+o	Interfaz de login.
+
+o	Interfaz de registro.
+
+o	Interfaz de recuperar contraseña.
+
+o	Interfaz de página de inicio.
+
+o	Interfaz de perfil de usuario.
+
+o	Interfaz de edición de datos personales.
+
+o	Interfaz de ingreso de preferencias.
+
+o	Interfaz de configuración del sistema.
+
+o	Interfaz de borrado de cuenta.
+
+o	Interfaz lista de amigos.
+
+o	Interfaz perfil de amigo.
+
+o	Interfaz de búsqueda de amigo.
+
+o	interfaz de perfil de amigo por agregar.
+
+o	interfaz de grupos de amigos.
+
+o	interfaz para crear y gestionar grupos.
+
+o	interfaz de para gestionar itinerarios.
+
+o	interfaz de chat con amigos.
+
 o	interfaz para crear y gestionar categorías de lugares turísticos y eventos.
 
 •	Interfaces con el usuario:
