@@ -1,1 +1,1 @@
-Aqui se colocan los diagramas
+![CUM6](https://i.imgur.com/DPOOhFg.png)
