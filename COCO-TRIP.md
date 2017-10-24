@@ -32,9 +32,13 @@ COCO-TRIP posee un modulo para la gestión de amigos y grupos, que tiene como ve
 COCO-TRIP posee un módulo para la gestión de eventos y actividades que busca facilitar la interacción del cliente con el aplicativo, el alcance del módulo es el siguiente:
 
 •	 Incrementar la satisfacción del cliente/usuario final con el aplicativo.
+
 •	 Facilitar la búsqueda de eventos y lugares turísticos de preferencia del cliente.
+
 •	 Facilitar la creación de eventos públicos o privados.
+
 •	 Disminuir los tiempos de búsqueda de eventos y sitios turísticos cercanos.
+
 
 * ### Módulo para la gestión de del itinerario
 COCO-TRIP contará con un módulo para la gestión del itinerario, el cual ofrecerá varias funcionalidades que podrán ser utilizadas por el usuario final del producto, entre las cuales estarán: la gestión del itinerario, como lo indica el nombre del módulo, que abarca la consulta, creación, modificación y eliminación del mismo; y la posibilidad de agregar, quitar y consultar el detalle de eventos, actividades o lugares turísticos. 
