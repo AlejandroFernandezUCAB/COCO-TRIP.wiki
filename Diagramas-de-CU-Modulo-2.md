@@ -10,3 +10,6 @@
 
 ## Diagrama CU Configurar el sistema
 ![Modulo_2](http://i67.tinypic.com/2iqdcgh.jpg)
+
+## Diagrama CU Borrar Cuenta
+![Modulo_2](http://i63.tinypic.com/14xl9w1.jpg)
