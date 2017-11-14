@@ -29,7 +29,7 @@
 * [Vista lógica](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-L%C3%B3gica)
 * [Vista de implementación](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-de-Implementaci%C3%B3n)
 * [Vista de seguridad](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-de-Seguridad)
-* [Calidad]
+* [Calidad](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Calidad)
 * [Diagrama ER]
 * [Diagrama de Clases]
 * [Diagramas de secuencia]
