@@ -1,7 +1,5 @@
 Diagramas de Secuencia Modulo 3
 
-## Diagramas de Caso de Uso - Módulo 3
-
 ![](https://scontent-mia3-1.xx.fbcdn.net/v/t34.0-12/23584854_2021283101462445_1327181038_n.png?oh=643aa4487ee124364ca14868c62951f7&oe=5A0E228C)
 
 ![](https://scontent-mia3-1.xx.fbcdn.net/v/t35.0-12/23600813_2021283111462444_1765670016_o.png?oh=c04a01429f93992091963e5a7c431cf5&oe=5A0DFD80)
