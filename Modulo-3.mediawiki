@@ -219,52 +219,7 @@
 
 {| 
 !Caso de Uso
-|CU_03_06: Recomendar Aplicación
-|-
-!colspan="2"|Precondiciones
-|-
-|colspan="2"|
-# Haber iniciado sesión en la cuenta del usuario
-# Haber buscado mediante facebook y seleccionado a la persona que se desea recomendar la aplicación.
-|-
-!Condición Final del Éxito
-|Se envía correctamente un correo con información y link de la aplicación.
-|-
-!Condición Final de Fallo
-|No se envía correctamente el correo.
-|-
-!Actor Primario
-|*Usuario.
-|-
-!Disparador
-|Presiona el botón “Recomendar aplicación”
-|-
-!colspan="2"|Escenario Principal de Éxito
-|-
-|colspan="2"|
-#El usuario selecciona la opción “Recomendar aplicación”.
-#El sistema despliega una ventana flotante en la cual el usuario debe confirmar la acción.
-#El usuario selecciona “aceptar” para confirmar la acción y enviar el correo.
-#El CU termina.
-|-
-!colspan="2"|Extensiones
-|-
-|colspan="2"|
-#El usuario selecciona cancelar.
-|-
-!colspan="2"|Planificación
-|-
-|colspan="2"|
-#Prioridad: Alta
-#Fecha: 
-|}
-
-
-=== CU_03_07 ===
-
-{| 
-!Caso de Uso
-|CU_03_07: Recibir Notificaciones
+|CU_03_06: Recibir Notificaciones
 |-
 !colspan="2"|Precondiciones
 |-
