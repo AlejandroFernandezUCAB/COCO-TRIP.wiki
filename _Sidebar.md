@@ -22,4 +22,4 @@
 -------------------
 # Documento DAS
 -------------------
-* [Introducción]
+* [Introducción](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Introducci%C3%B3n)
