@@ -26,7 +26,7 @@
    * [Propósito](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Introducci%C3%B3n#prop%C3%B3sito)
 * [Representación arquitectónica](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Representaci%C3%B3n-Arquitectonica)
 * [Metas de la arquitectura y restricciones](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Metas-de-la-Arquitectura-y-Restricciones)
-* [Vista lógica]
+* [Vista lógica](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-L%C3%B3gica)
 * [Vista de implementación]
 * [Vista de seguridad]
 * [Calidad]
