@@ -32,5 +32,5 @@
 * [Calidad](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Calidad)
 * [Diagrama ER](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagrama-ER)
 * [Diagrama de Clases](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagrama-de-Clases)
-* [Diagramas de secuencia]
-* [Diagramas de casos de uso]
+* [Diagramas de secuencia](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagrama-de-Secuencia)
+* [Diagramas de casos de uso](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagramas-de-Casos-de-Uso)
