@@ -24,7 +24,7 @@
 -------------------
 * [Introducción](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Introducci%C3%B3n)
    * [Propósito](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Introducci%C3%B3n#prop%C3%B3sito)
-* [Representación arquitectónica] 
+* [Representación arquitectónica] (https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Representaci%C3%B3n-Arquitectonica)
 * [Metas de la arquitectura y restricciones]
 * [Vista lógica]
 * [Vista de implementación]
