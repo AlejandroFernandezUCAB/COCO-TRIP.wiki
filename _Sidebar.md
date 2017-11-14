@@ -24,3 +24,13 @@
 -------------------
 * [Introducción](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Introducci%C3%B3n)
    * [Propósito](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Introducci%C3%B3n#prop%C3%B3sito)
+* [Representación arquitectónica] 
+* [Metas de la arquitectura y restricciones]
+* [Vista lógica]
+* [Vista de implementación]
+* [Vista de seguridad]
+* [Calidad]
+* [Diagrama ER]
+* [Diagrama de Clases]
+* [Diagramas de secuencia]
+* [Diagramas de casos de uso]
