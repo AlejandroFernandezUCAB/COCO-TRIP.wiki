@@ -1,1 +1,1 @@
-Diagramas de Secuencia Modulo 5
+![](http://tinypic.com/r/fknqzs/9)
