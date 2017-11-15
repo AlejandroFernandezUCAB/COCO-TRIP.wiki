@@ -3,13 +3,13 @@
 ![Modulo_2](http://i64.tinypic.com/vz7cdy.jpg)
 
 ## Diagrama CU Modificar Datos Personales
-![Modulo_2](http://i64.tinypic.com/fa9au8.jpg)
+![Modulo_2](https://i.imgur.com/nUPzdPw.jpg)
 
 ## Diagrama CU Modificar Preferencias
-![Modulo_2](http://i64.tinypic.com/288bkv8.jpg)
+![Modulo_2](https://i.imgur.com/psGgNYU.jpg)
 
 ## Diagrama CU Configurar el sistema
-![Modulo_2](http://i67.tinypic.com/r9el9u.jpg)
+![Modulo_2](https://i.imgur.com/Pl5I32t.jpg)
 
 ## Diagrama CU Borrar Cuenta
-![Modulo_2](http://i63.tinypic.com/14xl9w1.jpg)
+![Modulo_2](https://i.imgur.com/JSE0kIW.jpg)
