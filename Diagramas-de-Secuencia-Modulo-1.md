@@ -1,1 +1,1 @@
- 
+ Diagramas de secuencia de modulo 1
