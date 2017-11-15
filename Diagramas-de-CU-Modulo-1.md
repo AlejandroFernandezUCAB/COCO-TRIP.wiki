@@ -1,1 +1,1 @@
-![Diagramas de CU Modulo 1]![](http://es.tinypic.com/r/2qkuqzm/9)
+![Diagramas de CU Modulo 1](http://es.tinypic.com/r/2qkuqzm/9)
