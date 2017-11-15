@@ -4,4 +4,4 @@ Diagramas de Secuencia Modulo 2
 
 ![Configurar el sistema - Diagrama de Secuencia INTERFAZ](https://i.imgur.com/dA9Fi29.jpg)
 
-![Cambiar Contraseña - Diagrama de Secuencia](https://imgur.com/a/GV86X.jpg)
+![Cambiar Contraseña - Diagrama de Secuencia](http://i68.tinypic.com/bgcrk5.jpg)
