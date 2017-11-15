@@ -1,1 +1,1 @@
-![Diagramas de CU Modulo 1](https://raw.githubusercontent.com/AlejandroFernandezUCAB/COCO-TRIP/Modulo_1/Diagramas/Casos%20de%20uso/Untitled%20Diagram.jpg)
+![Diagramas de CU Modulo 1]![](http://es.tinypic.com/r/2qkuqzm/9)
