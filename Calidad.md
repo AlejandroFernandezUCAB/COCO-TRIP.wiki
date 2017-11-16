@@ -1,6 +1,7 @@
 •	En esta sección se describe cómo la arquitectura contribuye a las características no funcionales del sistema
 
 •	Seguridad 
+
 	Despliegue de la información: la información con la que el usuario entra en contacto es manejada de forma cuidadosa, siempre tomando en cuenta los gustos y preferencias del usuario, por lo que se crea un ambiente interactivo que maximice el disfrute a la hora de interactuar con el sistema.
 	Validación de la información del usuario: un usuario cuenta con diferentes medios y métodos para autenticarse, ya sea mediante el uso de log in a través de Facebook o directamente usando el nombre de usuario o “username” o correo electrónico registrado en el sistema, el cual ante todo debe cumplir con la característica de ser único en el sistema. Además que la autenticación se completa suministrado una contraseña secreta. 
 
