@@ -516,14 +516,14 @@
 |*Usuario.
 |-
 !Disparador
-| Se selecciona la opción “Configuración de Notificaciones”, representada por el símbolo de engranaje
+| Se selecciona la opción “Configuración”, representada por el símbolo de engranaje
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# Se selecciona la opción “Configuración de Notificaciones”, representada por el símbolo de engranaje
-# Se muestra en pantalla las opciones de notificaciones, tanto el tipo como la frecuencia.
-# El usuario selecciona el tipo y/o frecuencia de notificaciones que se desea.
+# Se selecciona la opción “Configuración”, representada por el símbolo de engranaje
+# Se muestra en pantalla los tipos de notificaciones.
+# El usuario selecciona el tipo de notificaciones que se desea.
 # El usuario selecciona el botón “Aceptar”.
 # Se configuran exitosamente las notificaciones.
 # Fin del caso de uso
@@ -656,12 +656,12 @@
 |*Usuario.
 |-
 !Disparador
-|El usuario selecciona el icono de editar representado por un lápiz
+|El usuario selecciona el icono de configuración, representado por el símbolo de engranaje
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario selecciona el icono de editar representado por un lápiz
+# El usuario selecciona el icono de configuración, representado por el símbolo de engranaje
 # Se despliegan los itinerarios en pantalla
 # El usuario escoge el itinerario(s) que quiere que se reflejen en el calendario
 # El calendario es configurado exitosamente
@@ -702,12 +702,12 @@
 |*Usuario.
 |-
 !Disparador
-| El usuario selecciona el icono representado con forma que se desea adaptar la vista
+| El usuario selecciona el icono representado con forma que se desea adaptar la vista (mes, año)
 |-
 !colspan="2"|Escenario Principal de Éxito
 |-
 |colspan="2"|
-# El usuario selecciona el icono representado con la forma que se desea adaptar la vista.
+# El usuario selecciona el icono representado con la forma que se desea adaptar la vista (mes, año)
 # La vista del calendario se modifica según botón presionado.
 # Fin del caso de uso
 |-
