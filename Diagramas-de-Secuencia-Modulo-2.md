@@ -15,6 +15,9 @@ Borrar Usuario - Diagrama de Secuencia
 Agregar Preferencia - Diagrama de Secuencia
 ![Agregar Preferencia - Diagrama de Secuencia](http://i68.tinypic.com/25rm23k.jpg)
 
+Eliminar Preferencias - Diagrama de Secuencia
+![Eliminar Preferencias - Diagrama de Secuencia](http://i65.tinypic.com/10pynpt.jpg)
+
 Buscar Preferencias - Diagrama de Secuencia
 ![Buscar Preferencias - Diagrama de Secuencia](http://i64.tinypic.com/b9c40l.jpg)
 
