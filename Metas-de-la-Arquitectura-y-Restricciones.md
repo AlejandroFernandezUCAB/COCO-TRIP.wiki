@@ -10,6 +10,6 @@ Las principales metas a nivel de arquitectura son las siguientes:
 
 •	Sostenibilidad: La aplicación debe ser fácilmente mantenible a través del tiempo.
 
-En la planificación hemos encontrado las siguientes restricciones:
+En la planificación hemos encontrado la siguiente restriccion:
 
 a)	Restricciones de tecnología y uso de herramientas de desarrollo: tanto los instrumentos a utilizar, como también la plataforma tecnológica sobre la que se va a desarrollar el sistema están predefinidas. La implementación de la aplicación se realizara utilizando Html, typescript y C#, por lo tanto las herramientas utilizadas estarán limitadas por las funcionalidades ofrecidas por los mismos. 
