@@ -172,9 +172,8 @@
 !colspan="2"|Extensiones
 |-
 |colspan="2"|
-1.2 El usuario cambia la configuración de idioma.<br/>
-1.2 El usuario cambia la configuración de la cuenta de Facebook.<br/>
-1.3 El usuario cambia la configuración del idioma.<br/>
+1.1 El usuario cambia la configuración de idioma.<br/>
+1.2 El usuario cambia la configuración del idioma.<br/>
 
 
 |-
