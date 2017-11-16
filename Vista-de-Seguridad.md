@@ -5,7 +5,7 @@
 
 Se le solicitará al usuario para ingresar a su cuenta un nombre de usuario que será único y una contraseña. 
 
-**¿Cómo se aplicará?**
+* **¿Cómo se aplicará?**
 
 Al momento de ingresar al sistema el usuario deberá llenar un formulario en el cual deberá colocar el nombre de usuario y
 contraseña. 
