@@ -1,1 +1,1 @@
- Diagramas de secuencia de modulo 1
+ Diagramas de secuencia de modulo 1 ![diagrama secuencia Login](https://i.imgur.com/Y1MeH2U.png)
