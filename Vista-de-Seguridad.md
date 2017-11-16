@@ -1,6 +1,5 @@
-#Vista de seguridad
 
-Usuarios Autentificados
+**Usuarios Autentificados**
 
 **¿En qué consiste?**
 Se le solicitará al usuario para ingresar a su cuenta un nombre de usuario que será único y una contraseña. 
