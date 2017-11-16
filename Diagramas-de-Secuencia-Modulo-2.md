@@ -11,3 +11,7 @@ Cambiar Contraseña - Diagrama de Secuencia
 
 Borrar Usuario - Diagrama de Secuencia
 ![Borrar Usuario - Diagrama de Secuencia](http://i66.tinypic.com/2mcynp0.jpg)
+
+Agregar Preferencia - Diagrama de Secuencia
+
+![Agregar Preferencia - Diagrama de Secuencia](http://i68.tinypic.com/25rm23k.jpg)
