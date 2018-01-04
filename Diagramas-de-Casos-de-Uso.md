@@ -8,4 +8,4 @@
 | Diagrama de Modulo 6 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagramas-de-CU-Modulo-6) |
 | Diagrama de Modulo 7 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagramas-de-CU-Modulo-7) |
 | Diagrama de Modulo 8 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagramas-de-CU-Modulo-8) |
-| Diagrama de Modulo 9 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagramas-de-CU-Modulo-9) |
+| Diagrama de Modulo 9 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Casos-de-Uso-Modulo-9) |
