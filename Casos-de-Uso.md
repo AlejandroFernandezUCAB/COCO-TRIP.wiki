@@ -8,4 +8,4 @@
 | Casos de uso de Modulo 6 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Modulo-6) |
 | Casos de uso de Modulo 7 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Modulo-7) |
 | Casos de uso de Modulo 8 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Modulo-8) |
-| Casos de uso de Modulo 9 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Modulo-9) |
+| Casos de uso de Modulo 9 | [[Ver]](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Modulo-9(2da-Entrega)) |
