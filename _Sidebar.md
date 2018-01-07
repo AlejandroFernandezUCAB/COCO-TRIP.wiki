@@ -64,7 +64,7 @@
 * [Representación Arquitectónica](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Representaci%C3%B3n-Arquitectonica)
 * [Metas de la Arquitectura y Restricciones](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Metas-de-la-Arquitectura-y-Restricciones)
 * [Vista lógica](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-L%C3%B3gica)
-* [Vista de Implementación](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-de-Implementaci%C3%B3n)
+* [Vista de Implementación](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-de-Implementaci%C3%B3n.)
 * [Vista de Seguridad](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Vista-de-Seguridad)
 * [Calidad](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Calidad)
 * [Diagrama ER](https://github.com/AlejandroFernandezUCAB/COCO-TRIP/wiki/Diagrama-ER)
