@@ -176,7 +176,7 @@
 # El administrador podrá visualizar una tabla con todas las categorías existentes actualmente.
 # Fin de caso de uso.
 |-
-!colspan="2"|Subvariación
+!colspan="2"|Extensiones
 |-
 |colspan="2"|
 3.1.  CU_09_05. <br>
@@ -270,7 +270,7 @@
 # El administrador podrá visualizar la información referente a la categoría seleccionada.
 # Fin de caso de uso.
 |-
-!colspan="2"|Subvariación
+!colspan="2"|Extensiones
 |-
 |colspan="2"|
 2.1. El administrador selecciona la opción “Listar Subcategorías” de una categoría, en la lista de categorías, representada por el icono de una lista.<br>
