@@ -32,7 +32,7 @@
 
 ## Segunda Entrega
 | Módulo | Descripción | Integrante |
-| - | --- | --- | - |
+| - | --- | --- |
 | 1 | Módulo de ingreso y gestión de registro de usuario y página inicial | Francisco Niño | 
 | 1 | Módulo de ingreso y gestión de registro de usuario y página inicial | José Hernández |
 | 2 | Módulo para la gestión del perfil del usuario y sus preferencias | Jesús Rivero |
